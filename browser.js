@@ -198,7 +198,7 @@ function connectReplayPages(profile) {
       remember(report)
       // Cache only an edition accepted for display. An empty or older reply
       // may arrive while the page still shows the previous usable response.
-      if (retained || !report?.id || !report.hasContent || !received || (received.id || received.date) !== report.id) return
+      if (retained || !report?.id || !report.hasContent || !received || (received.id !== report.id && received.date !== report.id)) return
       try {
         sessionStorage.setItem(key, JSON.stringify({scope, edition: received}))
       } catch { /* An unavailable tab cache must never block reading. */ }

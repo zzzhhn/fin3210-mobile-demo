@@ -1064,9 +1064,10 @@ function marketRecord(overview, editionDate, isDemo) {
 
 function reportRecord(payload, isDemo) {
   if (!payload || typeof payload !== 'object' || Array.isArray(payload)) return null
-  // The published API also accepts the edition date as the route identifier.
-  const id = string(payload.id) || (isDateKey(payload.date) ? payload.date : '')
-  const date = isDateKey(payload.date) ? payload.date : isDateKey(id) ? id : ''
+  // The published API accepts calendar dates as route IDs.
+  const issuedId = isDateKey(payload.id) ? payload.id : ''
+  const date = isDateKey(payload.date) ? payload.date : issuedId
+  const id = issuedId && issuedId !== date ? '' : date
   const editionDate = isDemo && isDateKey(payload.sourceDate) ? payload.sourceDate : date
   const stocks = rows(payload.stocks).map(stock => stockRecord(stock, editionDate, isDemo)).filter(stock => stock &&
     (hasStockQuote(stock) || stock.reason || stock.explanation || stock.sources.length || stock.backgroundSources.length))
