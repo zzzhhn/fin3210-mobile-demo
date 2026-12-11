@@ -29,7 +29,13 @@ header {
 }
 header strong { font-size: 17px; }
 #back { visibility: hidden; padding-bottom: 3px; justify-self: start; width: 46px; height: 46px; font-size: 30px; line-height: 1; }
-#mode { justify-self: end; margin-right: 16px; color: #617080; font-size: 12px; }
+#mode { justify-self: end; min-height: 44px; padding-inline: 10px; margin-right: 6px; color: #617080; font-size: 12px; }
+.preference-recovery { padding-inline: 24px; }
+.preference-recovery h1 { margin-top: 0; }
+.preference-recovery p { margin: 0 0 18px; }
+.preference-recovery button { min-height: 44px; }
+#recovery-feedback { margin: 8px 0 0; }
+#recovery-feedback:empty { margin: 0; }
 body .picker-footer { max-width: 390px; margin: auto; }
 .article-actions { display: flex; align-items: center; justify-content: start; gap: 20px; }
 .article-actions a { font-size: 14px; font-weight: 600; text-decoration: none; background: #294971; color: white; padding: 11px 22px; border-radius: 8px; }

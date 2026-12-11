@@ -29,11 +29,20 @@ function address(url, push) {
 }
 
 let toastTimer
+function usePreferenceStorage(action) {
+  try {
+    return action()
+  } catch (error) {
+    if (!useService && error instanceof PreferenceStorageError) showPreferenceRecovery(error)
+    throw error
+  }
+}
+
 const wx = {
   hideKeyboard: () => document.activeElement?.blur(),
   stopPullDownRefresh() {},
-  getStorageSync: key => JSON.parse(preferences.getItem(storageKey(key))),
-  setStorageSync: (key, value) => preferences.setItem(storageKey(key), JSON.stringify(value)),
+  getStorageSync: key => usePreferenceStorage(() => readPreferences(key)),
+  setStorageSync: (key, value) => usePreferenceStorage(() => writePreferences(key, value)),
   async request({url, data, success, fail}) {
     try {
       const response = await fetch(url, {
@@ -62,6 +71,14 @@ const wx = {
     toast.hidden = false
     toastTimer = setTimeout(() => { toast.hidden = true }, 1800)
   },
+  openExternalSource(value) {
+    try {
+      const url = new URL(value)
+      if (url.protocol === 'https:' || url.protocol === 'http:') {
+        window.open(url.href, '_blank', 'noopener,noreferrer')
+      }
+    } catch { /* No external navigation without a valid source URL. */ }
+  },
   async setClipboardData({data, success}) {
     try {
       await navigator.clipboard.writeText(data)
@@ -70,6 +87,29 @@ const wx = {
       window.prompt('原文链接', data)
     }
   }
+}
+
+function showPreferenceRecovery(error) {
+  const recovery = select('#preference-recovery')
+  if (!recovery.hidden) return
+
+  const heading = select('#recovery-title')
+  const continueButton = select('#temporary-continue')
+  heading.textContent = error.message
+  if (temporary !== null) continueButton.textContent = '重新开始临时自选'
+  continueButton.onclick = () => {
+    try {
+      startTemporary()
+    } catch {
+      select('#recovery-feedback').textContent = '无法保存临时自选。请允许浏览器使用站点存储后重试。'
+    }
+  }
+  select('#recovery-retry').onclick = () => location.reload()
+  select('#page-content').hidden = true
+  if (!preferencePrefix()) select('#mode').hidden = true
+  back.style.visibility = 'hidden'
+  recovery.hidden = false
+  heading.focus()
 }
 
 // Keep the header and actions still while a new panel takes their place.
@@ -130,11 +170,48 @@ function setupTabs(tabs) {
   }
 }
 
+// The native page stack shares the last readable edition. Browser routes reload JS,
+// so pass the same snapshot across a tab's detail/source pages.
+function connectReplayPages(profile) {
+  const api = load('services/api')
+  const reports = load('utils/report')
+  const scope = JSON.stringify([profile.stockIds, profile.sectorIds, profile.effectiveDate])
+  const key = preferencePrefix() + 'fin3210.openEdition'
+  if (params.has('reportId')) {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(key))
+      if (saved && saved.scope === scope) {
+        const report = reports.reportRecord(saved.edition, api.isDemo)
+        if (report && report.id === params.get('reportId')) reports.rememberReport(report)
+      }
+    } catch { /* The page can still fetch its edition normally. */ }
+  } else if (page === 'pages/brief/index') {
+    let received
+    const getLatestBrief = api.getLatestBrief
+    api.getLatestBrief = async () => {
+      received = await getLatestBrief()
+      return received
+    }
+    const remember = reports.rememberReport
+    reports.rememberReport = report => {
+      const retained = report && reports.recentReport(report.id) === report
+      remember(report)
+      // Cache only an edition accepted for display. An empty or older reply
+      // may arrive while the page still shows the previous usable response.
+      if (retained || !report?.id || !report.hasContent || !received || (received.id || received.date) !== report.id) return
+      try {
+        sessionStorage.setItem(key, JSON.stringify({scope, edition: received}))
+      } catch { /* An unavailable tab cache must never block reading. */ }
+    }
+  }
+}
+
 async function start() {
   if (!useService) {
     setupReplay()
-    const firstVisit = !load('services/demo').getProfile()
-    if (firstVisit && page !== 'pages/picker/index') return location.replace(previewBasePath + '?page=picker')
+    const profile = load('services/demo').getProfile()
+    if (profile) connectReplayPages(profile)
+    if (!profile && page !== 'pages/picker/index') return location.replace(previewBasePath + '?page=picker')
   } else {
     const response = await fetch('/api/morning-brief', {cache: 'no-store', signal: AbortSignal.timeout(8000)})
     if (!response.ok || !(await response.json()).configured) throw Error('Service unavailable')
@@ -166,7 +243,7 @@ function mountPage() {
       await loadArticle.call(this)
       const url = this.data.entry?.url
       const actions = select('.article-actions')
-      if (!actions || !/^https:\/\//i.test(url) || actions.querySelector('a')) return
+      if (!actions || !/^https?:\/\//i.test(url) || actions.querySelector('a')) return
       const original = document.createElement('a')
       original.href = url
       original.target = '_blank'
@@ -178,7 +255,7 @@ function mountPage() {
   if (page === 'pages/picker/index' && params.get('mode') !== 'edit') {
     const returnToBrief = methods.returnToBrief
     methods.returnToBrief = function () {
-      preferences.setItem(storageKey(tipKey), '1')
+      withReadingTip((storage, key) => storage.setItem(key, '1'))
       returnToBrief.call(this)
     }
   }
@@ -270,7 +347,8 @@ function mountPage() {
   })
 }
 
-start().catch(() => {
+start().catch(error => {
+  if (!useService && error instanceof PreferenceStorageError) return
   const retry = document.createElement('button')
   retry.className = 'state-action link-button'
   retry.textContent = '加载失败，点击重试'

@@ -8,7 +8,7 @@
   <link rel="icon" href="data:,">
   <title>盘前早报</title>
   <link rel="stylesheet" href="app.css">
-  <link id="preview-style" rel="stylesheet" href="preview.css?v=587a3e4c767b">
+  <link id="preview-style" rel="stylesheet" href="preview.css?v=96b3f4df15cd">
 </head>
 <body>
   <header>
@@ -23,11 +23,18 @@
       <button value="cancel">取消</button>
     </form>
   </dialog>
-  <div id="mount"></div>
+  <section id="preference-recovery" class="state preference-recovery" aria-labelledby="recovery-title" hidden>
+    <h1 id="recovery-title" class="state-title" tabindex="-1"></h1>
+    <p>原有自选会保留。临时自选仅在这个标签页可用。</p>
+    <button id="temporary-continue" class="button-primary">用临时自选继续</button>
+    <button id="recovery-retry" class="state-action link-button">重新读取</button>
+    <p id="recovery-feedback" role="status"></p>
+  </section>
+  <div id="page-content"><div id="mount"></div></div>
   <div id="toast" role="status" hidden></div>
   <script src="glass.js"></script>
-  <script src="pages.js?v=9ea15fc66e7d"></script>
-  <script src="onboarding.js?v=f3279b801dac"></script>
-  <script src="browser.js?v=3b39c4ad1a01"></script>
+  <script src="pages.js?v=ec2ba5fbdef8"></script>
+  <script src="onboarding.js?v=7fcbf9439653"></script>
+  <script src="browser.js?v=1f101e137329"></script>
 </body>
 </html>

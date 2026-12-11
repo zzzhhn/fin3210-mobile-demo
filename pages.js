@@ -1,41 +1,28 @@
 const useService = false;
 const titles = {"pages/brief/index":"盘前早报","pages/picker/index":"选择关注","pages/detail/index":"早报详情","pages/source/index":"消息详情"};
-const templates = (()=>{var G={};var R={};var X=function(a){return a==null?Object.create(null):a};var Y=function(a){return a==null?'':String(a)};var Z=function(a,b){if(a===true)return true;if(a)return a[b]};var P=function(a){return typeof a==='function'?a:()=>{}};var Q={a:function(a){for(var i=0;i<a.length;i++)if(a[i])return a},b:function(b){var a=Object.values(b);for(var i=0;i<a.length;i++)if(a[i])return a}};G["pages/brief/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,e,g=(C,T)=>{C||K||U.dateText?T(Y(D.dateText)):T()},f=(C,T,E)=>{if(e===1){E("text",{},(N,C)=>{if(C)L(N,"edition-date")},g)}},h=(C,T)=>{var $A=D.updateText;C||K||!!U.updateText||($A?!!U.updateText||undefined:undefined)?T(Y($A?D.updateText+" 发布":"交易日 09:00 更新"),(N)=>{A["updateText"][0]=A["updateText"][1]=(D,E,T)=>{var $B=D.updateText;T(N,Y($B?D.updateText+" 发布":"交易日 09:00 更新"))}}):T()},d=(C,T,E,B)=>{e=D.dateText?1:0;B(e,f);E("text",{},(N,C)=>{if(C)L(N,"edition-time")},h)},i=(C,T)=>{C?T("管理关注"):T()},c=(C,T,E)=>{E("view",{},(N,C)=>{},d);E("button",{},(N,C)=>{if(C)L(N,"link-button manage");if(C)O(N,"bindtap","editPreferences");if(C||K||U.tab)R.d(N,"tab",D.tab,!0)},i)},j,m=(C,T)=>{C?T("早报重点"):T()},o=(C,p,q,r,s,t,T,E,B)=>{var u,w=(C,T)=>{C||K||Z(r,"text")?T(Y(X(p).text)):T()},x=(C,T)=>{C||K||Z(r,"text")?T(Y(X(p).text)):T()},v=(C,T,E)=>{if(u===1){E("text",{},(N,C)=>{if(C)L(N,"focus-link");if(C)O(N,"bindtap","openFocusLink");if(C)O(N,"role","link");if(C)O(N,"tabindex","0");if(C||K||Z(r,"kind"))R.d(N,"kind",X(p).kind,!0);if(C||K||Z(r,"id"))R.d(N,"id",X(p).id,!0)},w)}else{E("text",{},(N,C)=>{},x)}};u=X(p).kind?1:0;B(u,v);s=undefined;r=undefined},n=(C,T,E,B,F)=>{F(D.focus,"key",C||K?undefined:U.focus,[0,"focus"],o)},l=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"market-heading")},m);E("text",{},(N,C)=>{if(C)L(N,"focus-paragraph");if(C)O(N,"space","ensp")},n)},k=(C,T,E)=>{if(j===1){E("view",{},(N,C)=>{if(C)L(N,"brief-focus")},l)}},p,t=(C,T)=>{C?T("大盘概览"):T()},u,w=(C,T)=>{C||K||Z(U.market,"closeLabel")?T(Y(X(D.market).closeLabel)):T()},v=(C,T,E)=>{if(u===1){E("text",{},(N,C)=>{if(C)L(N,"market-date")},w)}},s=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"market-heading")},t);u=X(X(D.market).indices).length?1:0;B(u,v)},x,A0=(C,B0,C0,D0,E0,F0,T,E)=>{var H0=(C,T)=>{C||K||Z(D0,"name")?T(Y(X(B0).name)):T()},J0=(C,T)=>{C||K||Z(D0,"closeText")?T(Y(X(B0).closeText)):T()},K0=(C,T)=>{C||K||Z(D0,"changeText")?T(Y(X(B0).changeText)):T()},I0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"index-close")},J0);E("text",{},(N,C)=>{if(C||K||!!Z(D0,"changeColor")||undefined)L(N,"quote-change index-change "+Y(X(B0).changeColor))},K0)},G0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"index-name")},H0);E("view",{},(N,C)=>{if(C)L(N,"index-values")},I0)};E("view",{},(N,C)=>{if(C)L(N,"market-index")},G0);E0=undefined;D0=undefined},z=(C,T,E,B,F)=>{F(X(D.market).indices,"id",C||K?undefined:Z(U.market,"indices"),[0,"market","indices"],A0)},y=(C,T,E)=>{if(x===1){E("view",{},(N,C)=>{if(C)L(N,"market-indices")},z)}},B0,E0=(C,F0,G0,H0,I0,J0,T,E,B)=>{var K0,O0=(C,T)=>{C||K||Z(H0,"title")?T(Y(X(F0).title)):T()},P0,S0,U0=(C,T)=>{C||K||Z(H0,"byline")?T(Y(X(F0).byline)):T()},T0=(C,T,E)=>{if(S0===1){E("text",{},(N,C)=>{},U0)}},V0,X0=(C,T)=>{C||K||Z(H0,"impactText")?T(Y(X(F0).impactText)):T()},W0=(C,T,E)=>{if(V0===1){E("text",{},(N,C)=>{if(C||K||!!Z(H0,"impactColor")||undefined)L(N,"market-impact "+Y(X(F0).impactColor))},X0)}},R0=(C,T,E,B)=>{S0=X(F0).byline?1:0;B(S0,T0);V0=X(F0).impactText?1:0;B(V0,W0)},Q0=(C,T,E)=>{if(P0===1){E("view",{},(N,C)=>{if(C)L(N,"market-news-meta")},R0)}},N0=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"market-news-title")},O0);P0=X(F0).byline||X(F0).impactText?1:0;B(P0,Q0)},Y0=(C,T)=>{C?T("›"):T()},M0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"market-news-copy")},N0);E("text",{},(N,C)=>{if(C)L(N,"arrow")},Y0)},L0=(C,T,E)=>{if(K0===1){E("view",{},(N,C)=>{if(C)L(N,"market-news-link");if(C)O(N,"bindtap","openMarketNews");if(C)O(N,"role","button");if(C)O(N,"tabindex","0");if(C||K||Z(H0,"id"))R.d(N,"sourceId",X(F0).id,!0)},M0)}};K0=G0<2||D.showAllMarketNews?1:0;B(K0,L0);I0=undefined;H0=undefined},F0,H0=(C,T)=>{var $A=D.showAllMarketNews;C||K||!!U.showAllMarketNews||($A?undefined:undefined)?T(Y($A?"收起要闻":"全部要闻")):T()},G0=(C,T,E)=>{if(F0===1){E("button",{},(N,C)=>{if(C)L(N,"link-button market-more");if(C)O(N,"bindtap","toggleMarketNews")},H0)}},D0=(C,T,E,B,F)=>{F(X(D.market).news,"id",C||K?undefined:Z(U.market,"news"),[0,"market","news"],E0);F0=X(X(D.market).news).length>2?1:0;B(F0,G0)},C0=(C,T,E)=>{if(B0===1){E("view",{},(N,C)=>{if(C)L(N,"market-news")},D0)}},r=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"market-head")},s);x=X(X(D.market).indices).length?1:0;B(x,y);B0=X(X(D.market).news).length?1:0;B(B0,C0)},q=(C,T,E)=>{if(p===1){E("view",{},(N,C)=>{if(C)L(N,"market")},r)}},J0=(C,T)=>{C?T("自选股"):T()},K0=(C,T)=>{C?T("板块"):T()},L0=(C)=>{},I0=(C,T,E)=>{E("button",{},(N,C)=>{var $A=D.tab==="stocks";if(C||K||!!(U.tab||($A?undefined:undefined))||undefined)L(N,"tab "+Y($A?"active":""));if(C)O(N,"bindtap","switchTab");if(C)R.d(N,"tab","stocks",!0)},J0);E("button",{},(N,C)=>{var $A=D.tab==="sectors";if(C||K||!!(U.tab||($A?undefined:undefined))||undefined)L(N,"tab "+Y($A?"active":""));if(C)O(N,"bindtap","switchTab");if(C)R.d(N,"tab","sectors",!0)},K0);E("view",{},(N,C)=>{var $A=D.tab==="sectors";if(C||K||!!(U.tab||($A?undefined:undefined))||undefined)L(N,"tab-indicator "+Y($A?"tab-indicator-right":""));if(C)O(N,"aria-hidden","true")},L0)},M0,P0=(C,T)=>{C?T("重试"):T()},O0=(C,T,E)=>{C?T("刷新失败，正在显示上次读到的早报。"):T();E("text",{},(N,C)=>{if(C)L(N,"retry-text");if(C)O(N,"bindtap","refresh")},P0)},N0=(C,T,E)=>{if(M0===1){E("view",{},(N,C)=>{if(C)L(N,"status-message")},O0)}},Q0,S0=(C,T)=>{C?T("正在加载早报…"):T()},U0=(C,T)=>{C?T("早报加载失败"):T()},V0=(C,T)=>{C||K||U.error?T(Y(D.error)):T()},W0=(C,T)=>{C?T("重试"):T()},T0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},U0);E("view",{},(N,C)=>{if(C)L(N,"secondary")},V0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","refresh")},W0)},Y0=(C,T)=>{C?T("早报尚未发布"):T()},Z0=(C,T)=>{C?T("交易日 09:00 更新，可稍后刷新。"):T()},a0=(C,T)=>{C?T("刷新"):T()},X0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},Y0);E("view",{},(N,C)=>{if(C)L(N,"secondary")},Z0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","refresh")},a0)},b0,f0=(C,T)=>{C?T("股票"):T()},g0=(C,T)=>{C?T("昨收"):T()},h0=(C,T)=>{C?T("昨涨跌幅"):T()},i0=(C)=>{},j0=(C)=>{},e0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"ticker")},f0);E("text",{},(N,C)=>{if(C)L(N,"quote")},g0);E("text",{},(N,C)=>{if(C)L(N,"change")},h0);E("view",{},(N,C)=>{if(C)L(N,"signal")},i0);E("text",{},(N,C)=>{if(C)L(N,"arrow")},j0)},k0=(C,l0,m0,n0,o0,p0,T,E)=>{var t0=(C,T)=>{C||K||Z(n0,"name")?T(Y(X(l0).name)):T()},u0=(C,T)=>{C||K||Z(n0,"code")?T(Y(X(l0).code)):T()},s0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"item-name")},t0);E("text",{},(N,C)=>{if(C)L(N,"ticker-code")},u0)},v0=(C,T)=>{C||K||Z(n0,"closeText")?T(Y(X(l0).closeText)):T()},x0=(C,T)=>{C||K||Z(n0,"changeText")?T(Y(X(l0).changeText)):T()},w0=(C,T,E)=>{E("text",{},(N,C)=>{if(C||K||!!Z(n0,"changeColor")||undefined)L(N,"quote-change change-value "+Y(X(l0).changeColor))},x0)},y0=(C,T)=>{C||K||Z(n0,"outlookLabel")?T(Y(X(l0).outlookLabel)):T()},z0=(C,T)=>{C?T("›"):T()},r0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"ticker")},s0);E("text",{},(N,C)=>{if(C)L(N,"quote quote-value")},v0);E("view",{},(N,C)=>{if(C)L(N,"change")},w0);E("text",{},(N,C)=>{if(C||K||!!Z(n0,"outlookColor")||undefined)L(N,"signal direction "+Y(X(l0).outlookColor))},y0);E("text",{},(N,C)=>{if(C)L(N,"arrow")},z0)},A1,C1=(C,T)=>{var $A=X(l0).hasNews;C||K||!!Z(n0,"hasNews")||($A?Z(n0,"reason"):undefined)?T(Y($A?X(l0).reason:"本期暂无相关消息")):T()},B1=(C,T,E)=>{if(A1===1){E("view",{},(N,C)=>{if(C)L(N,"row-reason")},C1)}},q0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"row-main")},r0);A1=!X(l0).hasNews||X(l0).reason?1:0;B(A1,B1)};E("view",{},(N,C)=>{if(C)L(N,"feed-row");if(C)O(N,"bindtap","openItem");if(C)O(N,"role","button");if(C)O(N,"tabindex","0");if(C||K||!!(Z(n0,"name")||Z(n0,"code")||Z(n0,"closeText")||Z(n0,"changeText")||Z(n0,"outlookLabel")||Z(n0,"reason"))||undefined)O(N,"aria-label",X(l0).name+" "+X(l0).code+" 昨收 "+X(l0).closeText+" 昨涨跌幅 "+X(l0).changeText+" "+X(l0).outlookLabel+" "+X(l0).reason);if(C)R.d(N,"kind","stock",!0);if(C||K||Z(n0,"id"))R.d(N,"id",X(l0).id,!0)},q0);o0=undefined;n0=undefined},d0=(C,T,E,B,F)=>{E("view",{},(N,C)=>{if(C)L(N,"feed-columns");if(C)O(N,"aria-hidden","true")},e0);F(X(D.report).stocks,"id",C||K?undefined:Z(U.report,"stocks"),[0,"report","stocks"],k0)},m0=(C,T)=>{var $A=D.hasStocks;C||K||!!U.hasStocks||($A?undefined:undefined)?T(Y($A?"本期暂无自选股数据":"还没有关注股票")):T()},n0=(C,T)=>{var $A=D.hasStocks;C||K||!!U.hasStocks||($A?undefined:undefined)?T(Y($A?"刷新":"添加自选股")):T()},l0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},m0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");var $A=D.hasStocks;if(C||K||!!U.hasStocks||($A?undefined:undefined))O(N,"bindtap",$A?"refresh":"editPreferences")},n0)},c0=(C,T,E)=>{if(b0===1){E("view",{},(N,C)=>{if(C)L(N,"feed")},d0)}else{E("view",{},(N,C)=>{if(C)L(N,"state")},l0)}},o0,r0=(C,s0,t0,u0,v0,w0,T,E)=>{var z0=(C,T)=>{C||K||Z(u0,"name")?T(Y(X(s0).name)):T()},A1,C1=(C,T)=>{C||K||!!Z(Z(u0,"news"),"length")||undefined?T(Y(Y(X(X(s0).news).length)+" 条重点")):T()},B1=(C,T,E)=>{if(A1===1){E("text",{},(N,C)=>{if(C)L(N,"news-count")},C1)}},D1=(C,T)=>{C?T("›"):T()},y0=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"item-name")},z0);A1=X(X(s0).news).length?1:0;B(A1,B1);E("text",{},(N,C)=>{if(C)L(N,"arrow")},D1)},E1,G1=(C,T)=>{var $A=X(X(s0).news).length;C||K||!!Z(Z(u0,"news"),"length")||($A?Z(u0,"summary"):undefined)?T(Y($A?X(s0).summary:"本期暂无相关消息")):T()},F1=(C,T,E)=>{if(E1===1){E("view",{},(N,C)=>{if(C)L(N,"row-reason")},G1)}},x0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"sector-main")},y0);E1=X(s0).summary||!X(X(s0).news).length?1:0;B(E1,F1)};E("view",{},(N,C)=>{if(C)L(N,"feed-row");if(C)O(N,"bindtap","openItem");if(C)O(N,"role","button");if(C)O(N,"tabindex","0");if(C)R.d(N,"kind","sector",!0);if(C||K||Z(u0,"id"))R.d(N,"id",X(s0).id,!0)},x0);v0=undefined;u0=undefined},q0=(C,T,E,B,F)=>{F(X(D.report).sectors,"id",C||K?undefined:Z(U.report,"sectors"),[0,"report","sectors"],r0)},t0=(C,T)=>{var $A=D.hasSectors;C||K||!!U.hasSectors||($A?undefined:undefined)?T(Y($A?"本期暂无板块数据":"还没有关注板块")):T()},u0=(C,T)=>{var $A=D.hasSectors;C||K||!!U.hasSectors||($A?undefined:undefined)?T(Y($A?"刷新":"添加板块")):T()},s0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},t0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");var $A=D.hasSectors;if(C||K||!!U.hasSectors||($A?undefined:undefined))O(N,"bindtap",$A?"refresh":"editPreferences");if(C)R.d(N,"tab","sectors",!0)},u0)},p0=(C,T,E)=>{if(o0===1){E("view",{},(N,C)=>{if(C)L(N,"feed")},q0)}else{E("view",{},(N,C)=>{if(C)L(N,"state")},s0)}},R0=(C,T,E,B)=>{if(Q0===1){E("view",{},(N,C)=>{if(C)L(N,"state")},S0)}else if(Q0===2){E("view",{},(N,C)=>{if(C)L(N,"state")},T0)}else if(Q0===3){E("view",{},(N,C)=>{if(C)L(N,"state")},X0)}else if(Q0===4){b0=X(X(D.report).stocks).length?1:0;B(b0,c0)}else{o0=X(X(D.report).sectors).length?1:0;B(o0,p0)}},b=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"brief-top")},c);j=D.focus?1:0;B(j,k);p=D.market?1:0;B(p,q);E("view",{},(N,C)=>{if(C)L(N,"tabs brief-tabs")},I0);M0=D.error&&D.report?1:0;B(M0,N0);Q0=D.loading?1:D.error&&!D.report?2:!D.report?3:D.tab==="stocks"?4:0;B(Q0,R0)},a=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"screen brief")},b);C=!1;U=Object.create(null);K=!1};A=A||{"updateText":new Array(2)};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();G["pages/picker/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,b=(C)=>{},d,f=(C,T)=>{C?T("保存后，当前早报即时更新。"):T()},i=(C,T)=>{var $A=D.activeTab==="sectors";C||K||!!(U.activeTab||($A?undefined:undefined))||undefined?T(Y("第 "+Y($A?"1":"2")+" 步，共 2 步")):T()},j=(C,T)=>{var $A=D.activeTab==="sectors";C||K||!!U.activeTab||($A?undefined:undefined)?T(Y($A?"想关注哪些板块？":"想关注哪些股票？")):T()},h=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"picker-step")},i);E("view",{},(N,C)=>{if(C)L(N,"picker-title")},j)},k,m=(C,T)=>{var $A=D.sectorCount;C||K||!!U.sectorCount||($A?undefined:undefined)?T(Y($A?"继续选股票":"直接搜股票")):T()},l=(C,T,E)=>{if(k===1){E("button",{},(N,C)=>{if(C)L(N,"link-button picker-shortcut");if(C)O(N,"bindtap","openStockSearch")},m)}},g=(C,T,E,B)=>{E("view",{},(N,C)=>{},h);k=D.activeTab==="sectors"?1:0;B(k,l)},e=(C,T,E)=>{if(d===1){E("view",{},(N,C)=>{if(C)L(N,"picker-intro")},f)}else{E("view",{},(N,C)=>{if(C)L(N,"picker-guide")},g)}},o=(C,p,q,r,s,t,T,E)=>{var v,x=(C,T)=>{var $A=p==="stocks";C||K||!!r||($A?U.stockCount:U.sectorCount)?T(Y($A?D.stockCount:D.sectorCount)):T()},w=(C,T,E)=>{if(v===1){E("text",{},(N,C)=>{if(C)L(N,"tab-count")},x)}},u=(C,T,E,B)=>{var $A=p==="stocks";C||K||!!r||($A?undefined:undefined)?T(Y($A?"自选股":"板块")):T();var $B=p==="stocks";v=($B?D.stockCount:D.sectorCount)?1:0;B(v,w)};E("button",{},(N,C)=>{var $A=D.activeTab===p;if(C||K||!!(U.activeTab||r||($A?undefined:undefined))||undefined)L(N,"tab "+Y($A?"active":""));if(C)O(N,"bindtap","switchTab");if(C||K||r)R.d(N,"tab",p,!0)},u);s=undefined;r=undefined},p=(C)=>{},n=(C,T,E,B,F)=>{var $A=D.editing;F($A?["stocks","sectors"]:["sectors","stocks"],"*this",C||K?undefined:!!U.editing||($A?Q.a([]):Q.a([])),null,o);E("view",{},(N,C)=>{var $C=D.editing;var $B=D.activeTab===($C?"sectors":"stocks");if(C||K||!!(U.activeTab||U.editing||($C?undefined:undefined)||($B?undefined:undefined))||undefined)L(N,"tab-indicator "+Y($B?"tab-indicator-right":""));if(C)O(N,"aria-hidden","true")},p)},q,s=(C,T)=>{C?T("正在加载选项…"):T()},u=(C,T)=>{C?T("加载失败"):T()},v=(C,T)=>{C||K||U.error?T(Y(D.error)):T()},w=(C,T)=>{C?T("重试"):T()},t=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},u);E("view",{},(N,C)=>{if(C)L(N,"secondary")},v);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","loadOptions")},w)},y=(C)=>{},z=(C)=>{},A0,C0=(C,T)=>{C?T("×"):T()},B0=(C,T,E)=>{if(A0===1){E("button",{},(N,C)=>{if(C)L(N,"clear-search");if(C)O(N,"bindtap","clearSearch");if(C)O(N,"aria-label","清除搜索")},C0)}},x=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"search-icon")},y);E("input",{},(N,C)=>{if(C)L(N,"search-input");if(C||K||U.query)O(N,"value",D.query);if(C||K||U.searchFocused)O(N,"focus",D.searchFocused);if(C)O(N,"bindblur","blurSearch");var $A=D.activeTab==="stocks";if(C||K||!!U.activeTab||($A?undefined:undefined))O(N,"placeholder",$A?"搜索股票名称或代码":"搜索板块名称");if(C)O(N,"placeholder-class","search-placeholder");if(C)O(N,"confirm-type","search")},z);A0=D.query?1:0;B(A0,B0)},D0,G0=(C,H0,I0,J0,K0,L0,T,E)=>{var O0=(C,T)=>{C||K||Z(J0,"name")?T(Y(X(H0).name)):T()},P0,R0=(C,T)=>{C||K||Z(J0,"code")?T(Y(X(H0).code)):T()},Q0=(C,T,E)=>{if(P0===1){E("text",{},(N,C)=>{if(C)L(N,"choice-code")},R0)}},N0=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"choice-name")},O0);P0=X(H0).code?1:0;B(P0,Q0)},S0=(C,T)=>{var $A=X(H0).selected;C||K||!!Z(J0,"selected")||($A?undefined:undefined)?T(Y($A?"✓":"")):T()},M0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"choice-copy")},N0);E("text",{},(N,C)=>{var $A=X(H0).selected;if(C||K||!!(Z(J0,"selected")||($A?undefined:undefined))||undefined)L(N,"checkmark "+Y($A?"checked":""));if(C)O(N,"aria-hidden","true")},S0)};E("view",{},(N,C)=>{if(C)L(N,"choice");if(C)O(N,"bindtap","toggle");if(C)O(N,"hover-class","choice-pressed");if(C)O(N,"role","button");if(C)O(N,"tabindex","0");var $A=X(H0).selected;if(C||K||!!(Z(J0,"name")||Z(J0,"selected")||($A?undefined:undefined))||undefined)O(N,"aria-label",Y(X(H0).name)+"，"+Y($A?"已选":"未选"));if(C||K||Z(J0,"id"))R.d(N,"id",X(H0).id,!0);if(C||K||U.activeTab)R.d(N,"tab",D.activeTab,!0)},M0);K0=undefined;J0=undefined},F0=(C,T,E,B,F)=>{F(D.items,"id",C||K?undefined:U.items,[0,"items"],G0)},I0=(C,T)=>{var $A=D.query;var $B=D.activeTab==="stocks";var $C=D.activeTab==="stocks";C||K||!!U.query||($A?!!U.activeTab||($B?undefined:undefined):!!U.activeTab||($C?undefined:undefined))?T(Y($A?$B?"没找到相关股票":"没找到相关板块":$C?"股票目录暂无数据":"板块目录暂无数据")):T()},J0,L0=(C,T)=>{var $A=D.activeTab==="stocks";C||K||!!U.activeTab||($A?undefined:undefined)?T(Y($A?"试试股票简称或六位代码":"试试更短的板块名称")):T()},K0=(C,T,E)=>{if(J0===1){E("view",{},(N,C)=>{if(C)L(N,"secondary")},L0)}},H0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},I0);J0=D.query?1:0;B(J0,K0)},E0=(C,T,E)=>{if(D0===1){E("view",{},(N,C)=>{if(C)L(N,"choices")},F0)}else{E("view",{},(N,C)=>{if(C)L(N,"state")},H0)}},r=(C,T,E,B)=>{if(q===1){E("view",{},(N,C)=>{if(C)L(N,"state")},s)}else if(q===2){E("view",{},(N,C)=>{if(C)L(N,"state")},t)}else{E("view",{},(N,C)=>{if(C)L(N,"search")},x);D0=X(D.items).length?1:0;B(D0,E0)}},c=(C,T,E,B)=>{d=D.editing?1:0;B(d,e);E("view",{},(N,C)=>{if(C)L(N,"tabs picker-tabs")},n);q=D.loading?1:D.error?2:0;B(q,r)},N0,P0=(C,T)=>{C||K||!!(U.stockCount||U.sectorCount)||undefined?T(Y("已选 "+Y(D.stockCount)+" 只股票 · "+Y(D.sectorCount)+" 个板块")):T()},Q0=(C,T)=>{C?T("尚未选择"):T()},O0=(C,T,E)=>{if(N0===1){E("button",{},(N,C)=>{if(C)L(N,"selected-line selected-trigger");if(C)O(N,"bindtap","openSelected");if(C||K||!!(U.loading||U.saving||U.error)||undefined)O(N,"disabled",!!(D.loading||D.saving||!!D.error));if(C||K||!!(U.stockCount||U.sectorCount)||undefined)O(N,"aria-label","查看已选关注，"+Y(D.stockCount)+" 只股票，"+Y(D.sectorCount)+" 个板块")},P0)}else{E("view",{},(N,C)=>{if(C)L(N,"selected-line")},Q0)}},R0=(C,T)=>{var $A=D.editing;C||K||!!U.editing||($A?undefined:undefined)?T(Y($A?"保存关注":"开始看早报")):T()},M0=(C,T,E,B)=>{N0=D.total?1:0;B(N0,O0);E("button",{},(N,C)=>{if(C)L(N,"button-primary picker-save");if(C||K||!!(U.total||U.loading||U.saving||U.error)||undefined)O(N,"disabled",!!(!D.total||D.loading||D.saving||D.error));if(C||K||U.saving)O(N,"loading",D.saving);if(C)O(N,"bindtap","save")},R0)},S0,U0=(C)=>{},X0=(C,T)=>{C?T("已选关注"):T()},Y0=(C,T)=>{C?T("完成"):T()},W0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"selected-title")},X0);E("button",{},(N,C)=>{if(C)L(N,"link-button selected-action");if(C)O(N,"bindtap","closeSelected")},Y0)},a0=(C,b0,c0,d0,e0,f0,T,E)=>{var i0=(C,T)=>{C||K||Z(d0,"name")?T(Y(X(b0).name)):T()},j0=(C,T)=>{var $A=X(b0).tab==="stocks";C||K||!!Z(d0,"tab")||($A?Z(d0,"code"):undefined)?T(Y($A?X(b0).code:"板块")):T()},h0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"choice-name")},i0);E("text",{},(N,C)=>{if(C)L(N,"choice-code")},j0)},k0=(C,T)=>{C?T("移除"):T()},g0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"choice-copy")},h0);E("button",{},(N,C)=>{if(C)L(N,"link-button selected-action remove-selection");if(C)O(N,"bindtap","removeSelected");if(C||K||!!Z(d0,"name")||undefined)O(N,"aria-label","移除"+Y(X(b0).name));if(C||K||Z(d0,"tab"))R.d(N,"tab",X(b0).tab,!0);if(C||K||Z(d0,"id"))R.d(N,"id",X(b0).id,!0)},k0)};E("view",{},(N,C)=>{if(C)L(N,"selected-row")},g0);e0=undefined;d0=undefined},Z0=(C,T,E,B,F)=>{F(D.selectedItems,"key",C||K?undefined:U.selectedItems,[0,"selectedItems"],a0)},V0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"selected-head")},W0);E("scroll-view",{},(N,C)=>{if(C)L(N,"selected-list");if(C)O(N,"scroll-y",true)},Z0)},T0=(C,T,E)=>{if(S0===1){E("view",{},(N,C)=>{if(C)L(N,"selected-backdrop");if(C)O(N,"bindtap","closeSelected");if(C)O(N,"aria-hidden","true")},U0);E("view",{},(N,C)=>{if(C)L(N,"selected-sheet")},V0)}},a=(C,T,E,B)=>{E("page-meta",{},(N,C)=>{var $A=X(D.selectedItems).length;if(C||K||!!Z(U.selectedItems,"length")||($A?undefined:undefined))O(N,"page-style",$A?"overflow: hidden;":"")},b);E("view",{},(N,C)=>{if(C)L(N,"screen picker");if(C||K||!!Z(U.selectedItems,"length")||undefined)O(N,"aria-hidden",!!X(D.selectedItems).length)},c);E("view",{},(N,C)=>{if(C)L(N,"picker-footer");if(C||K||!!Z(U.selectedItems,"length")||undefined)O(N,"aria-hidden",!!X(D.selectedItems).length)},M0);S0=X(D.selectedItems).length?1:0;B(S0,T0);C=!1;U=Object.create(null);K=!1};A=A||{};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();G["pages/detail/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,c,e=(C,T)=>{C?T("正在加载详情…"):T()},g=(C,T)=>{C||K||!!U.error||undefined?T(Y(D.error||"这条早报暂不可见")):T()},h,j=(C,T)=>{C?T("重试"):T()},i=(C,T,E)=>{if(h===1){E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","load")},j)}},k=(C,T)=>{C?T("返回早报"):T()},f=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},g);h=D.error&&D.kind?1:0;B(h,i);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","goBack")},k)},m=(C,T)=>{C||K||!!(U.dateText||U.updateText)||undefined?T(Y(Y(D.dateText)+" "+Y(D.updateText))):T()},l=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"overline")},m)},n=(C,T)=>{C||K||Z(U.item,"name")?T(Y(X(D.item).name)):T()},o,r=(C,T)=>{C||K||Z(U.item,"code")?T(Y(X(D.item).code)):T()},t=(C,T)=>{C?T("昨收 "):T()},s=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"muted")},t);C||K||Z(U.item,"closeText")?T(Y(X(D.item).closeText)):T()},u,w=(C,T)=>{C||K||Z(U.item,"changeText")?T(Y(X(D.item).changeText)):T()},v=(C,T,E)=>{if(u===1){E("text",{},(N,C)=>{if(C||K||!!Z(U.item,"changeColor")||undefined)L(N,"quote-change stock-change "+Y(X(D.item).changeColor))},w)}},x=(C,T)=>{C||K||Z(U.item,"outlookLabel")?T(Y(X(D.item).outlookLabel)):T()},q=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"muted")},r);E("text",{},(N,C)=>{if(C)L(N,"stock-quote")},s);u=X(D.item).changeText!=="—"?1:0;B(u,v);E("view",{},(N,C)=>{if(C||K||!!Z(U.item,"outlookColor")||undefined)L(N,"direction "+Y(X(D.item).outlookColor))},x)},p=(C,T,E)=>{if(o===1){E("view",{},(N,C)=>{if(C)L(N,"stock-meta")},q)}},y,B0,D0=(C,T)=>{C||K||!!Z(Z(U.item,"priceSource"),"publisher")||undefined?T(Y(" · "+Y(X(X(D.item).priceSource).publisher))):T()},C0=(C,T,E)=>{if(B0===1){E("text",{},(N,C)=>{},D0)}},A0=(C,T,E,B)=>{C||K||!!Z(U.item,"closeDate")||undefined?T(Y("\n      收盘日期 "+Y(X(D.item).closeDate))):T();B0=X(X(D.item).priceSource).publisher?1:0;B(B0,C0)},z=(C,T,E)=>{if(y===1){E("view",{},(N,C)=>{if(C)L(N,"quote-date")},A0)}},E0,G0=(C,T)=>{C?T("本期暂无相关消息"):T()},F0=(C,T,E)=>{if(E0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section secondary")},G0)}},H0,K0=(C,T)=>{var $A=D.kind==="sector";C||K||!!U.kind||($A?undefined:undefined)?T(Y($A?"板块要点":"盘前要点")):T()},L0=(C,T)=>{var $A=D.kind==="stock";C||K||!!U.kind||($A?Z(U.item,"reason"):Z(U.item,"summary"))?T(Y($A?X(D.item).reason:X(D.item).summary)):T()},M0,O0=(C,T)=>{C||K||Z(U.item,"explanation")?T(Y(X(D.item).explanation)):T()},N0=(C,T,E)=>{if(M0===1){E("view",{},(N,C)=>{if(C)L(N,"explanation")},O0)}},J0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},K0);E("view",{},(N,C)=>{if(C)L(N,"lead")},L0);M0=X(D.item).explanation?1:0;B(M0,N0)},I0=(C,T,E)=>{if(H0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},J0)}},P0,S0=(C,T)=>{C?T("代表股昨收"):T()},T0=(C,T)=>{C||K||!!(Z(Z(U.item,"marketSnapshot"),"date")||Z(Z(U.item,"marketSnapshot"),"publisher"))||undefined?T(Y(Y(X(X(D.item).marketSnapshot).date)+" · "+Y(X(X(D.item).marketSnapshot).publisher))):T()},V0=(C,W0,X0,Y0,Z0,a0,T,E)=>{var d0=(C,T)=>{C||K||Z(Y0,"name")?T(Y(X(W0).name)):T()},e0=(C,T)=>{C||K||Z(Y0,"code")?T(Y(X(W0).code)):T()},c0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"source-title")},d0);E("view",{},(N,C)=>{if(C)L(N,"source-meta")},e0)},f0=(C,T)=>{C||K||Z(Y0,"closeText")?T(Y(X(W0).closeText)):T()},h0=(C,T)=>{C||K||Z(Y0,"changeText")?T(Y(X(W0).changeText)):T()},g0=(C,T,E)=>{E("text",{},(N,C)=>{if(C||K||!!Z(Y0,"changeColor")||undefined)L(N,"quote-change stock-change "+Y(X(W0).changeColor))},h0)},b0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"source-text")},c0);E("text",{},(N,C)=>{if(C)L(N,"stock-quote")},f0);E("view",{},(N,C)=>{if(C)L(N,"representative-change")},g0)};E("view",{},(N,C)=>{if(C)L(N,"source source-link representative-stock")},b0);Z0=undefined;Y0=undefined},U0=(C,T,E,B,F)=>{F(X(X(D.item).marketSnapshot).stocks,"id",C||K?undefined:Z(Z(U.item,"marketSnapshot"),"stocks"),[0,"item","marketSnapshot","stocks"],V0)},R0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},S0);E("view",{},(N,C)=>{if(C)L(N,"quote-date")},T0);E("view",{},(N,C)=>{if(C)L(N,"source-list")},U0)},Q0=(C,T,E)=>{if(P0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},R0)}},W0=(C,X0,Y0,Z0,a0,b0,T,E,B)=>{var c0,f0=(C,T)=>{C||K||Z(Z0,"title")?T(Y(X(X0).title)):T()},h0=(C,i0,j0,k0,l0,m0,T,E)=>{var p0=(C,T)=>{C||K||Z(k0,"title")?T(Y(X(i0).title)):T()},q0,s0=(C,T)=>{C||K||Z(Z(k0,"source"),"byline")?T(Y(X(X(i0).source).byline)):T()},r0=(C,T,E)=>{if(q0===1){E("view",{},(N,C)=>{if(C)L(N,"source-meta")},s0)}},t0,v0=(C,T)=>{C||K||Z(k0,"summary")?T(Y(X(i0).summary)):T()},u0=(C,T,E)=>{if(t0===1){E("view",{},(N,C)=>{if(C)L(N,"news-summary")},v0)}},o0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"source-title")},p0);q0=X(X(i0).source).byline?1:0;B(q0,r0);t0=X(i0).summary?1:0;B(t0,u0)},w0,y0=(C,T)=>{C?T("›"):T()},x0=(C,T,E)=>{if(w0===1){E("text",{},(N,C)=>{if(C)L(N,"arrow")},y0)}},n0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"source-text")},o0);w0=X(i0).source?1:0;B(w0,x0)};E("view",{},(N,C)=>{if(C)L(N,"source source-link");if(C)O(N,"bindtap","openSource");var $A=X(i0).source;if(C||K||!!Z(k0,"source")||($A?undefined:undefined))O(N,"role",$A?"button":"group");var $B=X(i0).source;if(C||K||!!Z(k0,"source")||($B?undefined:undefined))O(N,"tabindex",$B?0: -1);if(C||K||Z(Z(k0,"source"),"id"))R.d(N,"sourceId",X(X(i0).source).id,!0)},n0);l0=undefined;k0=undefined},g0=(C,T,E,B,F)=>{F(X(X0).rows,"id",C||K?undefined:Z(Z0,"rows"),[...b0,"rows"],h0)},e0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},f0);E("view",{},(N,C)=>{if(C)L(N,"source-list")},g0)},d0=(C,T,E)=>{if(c0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},e0)}};c0=X(X(X0).rows).length?1:0;B(c0,d0);a0=undefined;Z0=undefined},X0,a0=(C,T)=>{C?T("相关自选股"):T()},c0=(C,d0,e0,f0,g0,h0,T,E)=>{var j0=(C,T)=>{C||K||Z(f0,"name")?T(Y(X(d0).name)):T()},k0=(C,T)=>{C||K||Z(f0,"code")?T(Y(X(d0).code)):T()},l0=(C,T)=>{C?T("›"):T()},i0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"source-title")},j0);E("text",{},(N,C)=>{if(C)L(N,"source-meta after-title")},k0);E("text",{},(N,C)=>{if(C)L(N,"arrow")},l0)};E("button",{},(N,C)=>{if(C)L(N,"related-stock source");if(C)O(N,"bindtap","openStock");if(C||K||Z(f0,"id"))R.d(N,"id",X(d0).id,!0)},i0);g0=undefined;f0=undefined},b0=(C,T,E,B,F)=>{F(X(D.item).relatedStocks,"id",C||K?undefined:Z(U.item,"relatedStocks"),[0,"item","relatedStocks"],c0)},Z0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},a0);E("view",{},(N,C)=>{if(C)L(N,"source-list")},b0)},Y0=(C,T,E)=>{if(X0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},Z0)}},d=(C,T,E,B,F)=>{if(c===1){E("view",{},(N,C)=>{if(C)L(N,"state")},e)}else if(c===2){E("view",{},(N,C)=>{if(C)L(N,"state")},f)}else{E("view",{},(N,C)=>{if(C)L(N,"detail-meta")},l);E("view",{},(N,C)=>{if(C)L(N,"title detail-title")},n);o=D.kind==="stock"?1:0;B(o,p);y=D.kind==="stock"&&X(D.item).closeDate?1:0;B(y,z);E0=!X(D.item).hasNews?1:0;B(E0,F0);H0=D.kind==="stock"&&X(D.item).hasNews||X(D.item).showLead?1:0;B(H0,I0);P0=D.kind==="sector"&&X(D.item).marketSnapshot&&X(X(X(D.item).marketSnapshot).stocks).length?1:0;B(P0,Q0);F(X(D.item).sourceGroups,"title",C||K?undefined:Z(U.item,"sourceGroups"),[0,"item","sourceGroups"],W0);X0=D.kind==="sector"&&X(X(D.item).relatedStocks).length?1:0;B(X0,Y0)}},b=(C,T,E,B)=>{c=D.loading?1:D.error||!D.item?2:0;B(c,d)},a=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"screen detail")},b);C=!1;U=Object.create(null);K=!1};A=A||{};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();G["pages/source/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,c,e=(C,T)=>{C?T("正在加载消息…"):T()},g=(C,T)=>{C||K||U.error?T(Y(D.error)):T()},h=(C,T)=>{C?T("重试"):T()},f=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},g);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","load")},h)},i=(C,T)=>{C||K||!!Z(U.entry,"category")||undefined?T(Y(X(D.entry).category||"参考消息")):T()},j=(C,T)=>{C||K||Z(U.entry,"title")?T(Y(X(D.entry).title)):T()},k,m=(C,T)=>{C||K||Z(U.entry,"byline")?T(Y(X(D.entry).byline)):T()},l=(C,T,E)=>{if(k===1){E("view",{},(N,C)=>{if(C)L(N,"article-byline")},m)}},n,p=(C,T)=>{C||K||Z(U.entry,"summary")?T(Y(X(D.entry).summary)):T()},o=(C,T,E)=>{if(n===1){E("view",{},(N,C)=>{if(C)L(N,"article-intro")},p)}},q,t=(C,u,v,w,x,y,T,E)=>{var A0=(C,T)=>{C||K||Z(w,"label")?T(Y(X(u).label)):T()},B0=(C,T)=>{C||K||Z(w,"value")?T(Y(X(u).value)):T()},z=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"fact-label")},A0);E("text",{},(N,C)=>{if(C)L(N,"fact-value")},B0)};E("view",{},(N,C)=>{if(C)L(N,"fact")},z);x=undefined;w=undefined},s=(C,T,E,B,F)=>{F(X(D.entry).facts,"label",C||K?undefined:Z(U.entry,"facts"),[0,"entry","facts"],t)},r=(C,T,E)=>{if(q===1){E("view",{},(N,C)=>{if(C)L(N,"facts")},s)}},u,x=(C,T)=>{C?T("复制原文链接"):T()},w=(C,T,E)=>{E("button",{},(N,C)=>{if(C)L(N,"link-button article-copy");if(C)O(N,"bindtap","copySource")},x)},v=(C,T,E)=>{if(u===1){E("view",{},(N,C)=>{if(C)L(N,"article-actions")},w)}},d=(C,T,E,B)=>{if(c===1){E("view",{},(N,C)=>{if(C)L(N,"state")},e)}else if(c===2){E("view",{},(N,C)=>{if(C)L(N,"state")},f)}else if(c===3){E("view",{},(N,C)=>{if(C)L(N,"overline")},i);E("view",{},(N,C)=>{if(C)L(N,"title article-title")},j);k=X(D.entry).byline?1:0;B(k,l);n=X(D.entry).summary?1:0;B(n,o);q=X(X(D.entry).facts).length?1:0;B(q,r);u=X(D.entry).url?1:0;B(u,v)}},b=(C,T,E,B)=>{c=D.loading?1:D.error?2:D.entry?3:0;B(c,d)},a=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"screen article")},b);C=!1;U=Object.create(null);K=!1};A=A||{};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();return G})();
+const templates = (()=>{var G={};var R={};var X=function(a){return a==null?Object.create(null):a};var Y=function(a){return a==null?'':String(a)};var Z=function(a,b){if(a===true)return true;if(a)return a[b]};var P=function(a){return typeof a==='function'?a:()=>{}};var Q={a:function(a){for(var i=0;i<a.length;i++)if(a[i])return a},b:function(b){var a=Object.values(b);for(var i=0;i<a.length;i++)if(a[i])return a}};G["pages/brief/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,e,g=(C,T)=>{C||K||U.dateText?T(Y(D.dateText)):T()},f=(C,T,E)=>{if(e===1){E("text",{},(N,C)=>{if(C)L(N,"edition-date")},g)}},h=(C,T)=>{var $A=D.updateText;C||K||!!U.updateText||($A?!!U.updateText||undefined:undefined)?T(Y($A?D.updateText+" 发布":"交易日 09:00 更新"),(N)=>{A["updateText"][0]=A["updateText"][1]=(D,E,T)=>{var $B=D.updateText;T(N,Y($B?D.updateText+" 发布":"交易日 09:00 更新"))}}):T()},d=(C,T,E,B)=>{e=D.dateText?1:0;B(e,f);E("text",{},(N,C)=>{if(C)L(N,"edition-time")},h)},i=(C,T)=>{C?T("管理关注"):T()},c=(C,T,E)=>{E("view",{},(N,C)=>{},d);E("button",{},(N,C)=>{if(C)L(N,"link-button manage");if(C)O(N,"bindtap","editPreferences");if(C||K||U.tab)R.d(N,"tab",D.tab,!0)},i)},j,m=(C,T)=>{C?T("重试"):T()},l=(C,T,E)=>{C?T("刷新失败，当前显示上次读到的早报。 "):T();E("text",{},(N,C)=>{if(C)L(N,"retry-text");if(C)O(N,"bindtap","refresh")},m)},o=(C,T)=>{C?T("刷新"):T()},n=(C,T,E)=>{C||K||!!U.notice||undefined?T(Y(Y(D.notice)+" ")):T();E("text",{},(N,C)=>{if(C)L(N,"retry-text");if(C)O(N,"bindtap","refresh")},o)},k=(C,T,E)=>{if(j===1){E("view",{},(N,C)=>{if(C)L(N,"status-message")},l)}else if(j===2){E("view",{},(N,C)=>{if(C)L(N,"status-message")},n)}},p,s=(C,T)=>{C?T("早报重点"):T()},u=(C,v,w,x,y,z,T,E,B)=>{var A0,C0=(C,T)=>{C||K||Z(x,"text")?T(Y(X(v).text)):T()},D0=(C,T)=>{C||K||Z(x,"text")?T(Y(X(v).text)):T()},B0=(C,T,E)=>{if(A0===1){E("text",{},(N,C)=>{if(C)L(N,"focus-link");if(C)O(N,"bindtap","openFocusLink");if(C)O(N,"role","link");if(C)O(N,"tabindex","0");if(C||K||Z(x,"kind"))R.d(N,"kind",X(v).kind,!0);if(C||K||Z(x,"id"))R.d(N,"id",X(v).id,!0)},C0)}else{E("text",{},(N,C)=>{},D0)}};A0=X(v).kind?1:0;B(A0,B0);y=undefined;x=undefined},t=(C,T,E,B,F)=>{F(D.focus,"key",C||K?undefined:U.focus,[0,"focus"],u)},r=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"market-heading")},s);E("text",{},(N,C)=>{if(C)L(N,"focus-paragraph");if(C)O(N,"space","ensp")},t)},q=(C,T,E)=>{if(p===1){E("view",{},(N,C)=>{if(C)L(N,"brief-focus")},r)}},v,z=(C,T)=>{C?T("大盘概览"):T()},A0,C0=(C,T)=>{C||K||Z(U.market,"closeLabel")?T(Y(X(D.market).closeLabel)):T()},B0=(C,T,E)=>{if(A0===1){E("text",{},(N,C)=>{if(C)L(N,"market-date")},C0)}},y=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"market-heading")},z);A0=X(X(D.market).indices).length?1:0;B(A0,B0)},D0,G0=(C,H0,I0,J0,K0,L0,T,E)=>{var O0,Q0=(C,T)=>{C||K||!!Z(J0,"closeDateText")||undefined?T(Y(" · "+Y(X(H0).closeDateText))):T()},P0=(C,T,E)=>{if(O0===1){E("text",{},(N,C)=>{if(C)L(N,"index-date")},Q0)}},N0=(C,T,E,B)=>{C||K||Z(J0,"name")?T(Y(X(H0).name)):T();O0=!X(D.market).sharedDate&&X(H0).closeDateText?1:0;B(O0,P0)},S0,U0=(C,T)=>{C||K||Z(J0,"closeText")?T(Y(X(H0).closeText)):T()},T0=(C,T,E)=>{if(S0===1){E("text",{},(N,C)=>{if(C)L(N,"index-close")},U0)}},V0,X0=(C,T)=>{C||K||Z(J0,"changeText")?T(Y(X(H0).changeText)):T()},W0=(C,T,E)=>{if(V0===1){E("text",{},(N,C)=>{if(C||K||!!Z(J0,"changeColor")||undefined)L(N,"quote-change index-change "+Y(X(H0).changeColor))},X0)}},R0=(C,T,E,B)=>{S0=X(H0).closeText?1:0;B(S0,T0);V0=X(H0).changeText!=="—"?1:0;B(V0,W0)},M0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"index-name")},N0);E("view",{},(N,C)=>{if(C)L(N,"index-values")},R0)};E("view",{},(N,C)=>{if(C)L(N,"market-index")},M0);K0=undefined;J0=undefined},F0=(C,T,E,B,F)=>{F(X(D.market).indices,"id",C||K?undefined:Z(U.market,"indices"),[0,"market","indices"],G0)},E0=(C,T,E)=>{if(D0===1){E("view",{},(N,C)=>{if(C)L(N,"market-indices")},F0)}},H0,K0=(C,L0,M0,N0,O0,P0,T,E,B)=>{var Q0,U0=(C,T)=>{C||K||Z(N0,"title")?T(Y(X(L0).title)):T()},V0,Y0,a0=(C,T)=>{C||K||Z(N0,"byline")?T(Y(X(L0).byline)):T()},Z0=(C,T,E)=>{if(Y0===1){E("text",{},(N,C)=>{},a0)}},b0,d0=(C,T)=>{C||K||Z(N0,"impactText")?T(Y(X(L0).impactText)):T()},c0=(C,T,E)=>{if(b0===1){E("text",{},(N,C)=>{if(C||K||!!Z(N0,"impactColor")||undefined)L(N,"market-impact "+Y(X(L0).impactColor))},d0)}},X0=(C,T,E,B)=>{Y0=X(L0).byline?1:0;B(Y0,Z0);b0=X(L0).impactText?1:0;B(b0,c0)},W0=(C,T,E)=>{if(V0===1){E("view",{},(N,C)=>{if(C)L(N,"market-news-meta")},X0)}},T0=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"market-news-title")},U0);V0=X(L0).byline||X(L0).impactText?1:0;B(V0,W0)},e0,g0=(C,T)=>{C?T("›"):T()},h0=(C,T)=>{C||K||U.inlineSourceAction?T(Y(D.inlineSourceAction)):T()},f0=(C,T,E)=>{if(e0===1){E("text",{},(N,C)=>{if(C)L(N,"arrow")},g0)}else if(e0===2){E("text",{},(N,C)=>{if(C)L(N,"inline-copy")},h0)}},S0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"market-news-copy")},T0);e0=X(D.report).id&&X(L0).id?1:X(L0).url?2:0;B(e0,f0)},R0=(C,T,E)=>{if(Q0===1){E("view",{},(N,C)=>{if(C)L(N,"market-news-link");if(C)O(N,"bindtap","openMarketNews");var $A=X(D.report).id&&X(L0).id||X(L0).url;if(C||K||!!(Z(U.report,"id")||Z(N0,"id")||Z(N0,"url"))||($A?undefined:undefined))O(N,"role",$A?"button":"group");var $B=X(D.report).id&&X(L0).id||X(L0).url;if(C||K||!!(Z(U.report,"id")||Z(N0,"id")||Z(N0,"url"))||($B?undefined:undefined))O(N,"tabindex",$B?0: -1);if(C||K||Z(N0,"id"))R.d(N,"sourceId",X(L0).id,!0);if(C||K||Z(N0,"url"))R.d(N,"url",X(L0).url,!0)},S0)}};Q0=M0<2||D.showAllMarketNews?1:0;B(Q0,R0);O0=undefined;N0=undefined},L0,N0=(C,T)=>{var $A=D.showAllMarketNews;C||K||!!U.showAllMarketNews||($A?undefined:undefined)?T(Y($A?"收起要闻":"全部要闻")):T()},M0=(C,T,E)=>{if(L0===1){E("button",{},(N,C)=>{if(C)L(N,"link-button market-more");if(C)O(N,"bindtap","toggleMarketNews")},N0)}},J0=(C,T,E,B,F)=>{F(X(D.market).news,"key",C||K?undefined:Z(U.market,"news"),[0,"market","news"],K0);L0=X(X(D.market).news).length>2?1:0;B(L0,M0)},I0=(C,T,E)=>{if(H0===1){E("view",{},(N,C)=>{if(C)L(N,"market-news")},J0)}},x=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"market-head")},y);D0=X(X(D.market).indices).length?1:0;B(D0,E0);H0=X(X(D.market).news).length?1:0;B(H0,I0)},w=(C,T,E)=>{if(v===1){E("view",{},(N,C)=>{if(C)L(N,"market")},x)}},P0=(C,T)=>{C?T("自选股"):T()},Q0=(C,T)=>{C?T("板块"):T()},R0=(C)=>{},O0=(C,T,E)=>{E("button",{},(N,C)=>{var $A=D.tab==="stocks";if(C||K||!!(U.tab||($A?undefined:undefined))||undefined)L(N,"tab "+Y($A?"active":""));if(C)O(N,"bindtap","switchTab");if(C)R.d(N,"tab","stocks",!0)},P0);E("button",{},(N,C)=>{var $A=D.tab==="sectors";if(C||K||!!(U.tab||($A?undefined:undefined))||undefined)L(N,"tab "+Y($A?"active":""));if(C)O(N,"bindtap","switchTab");if(C)R.d(N,"tab","sectors",!0)},Q0);E("view",{},(N,C)=>{var $A=D.tab==="sectors";if(C||K||!!(U.tab||($A?undefined:undefined))||undefined)L(N,"tab-indicator "+Y($A?"tab-indicator-right":""));if(C)O(N,"aria-hidden","true")},R0)},S0,U0=(C,T)=>{C?T("正在加载早报…"):T()},W0=(C,T)=>{C?T("早报加载失败"):T()},X0=(C,T)=>{C||K||U.error?T(Y(D.error)):T()},Y0=(C,T)=>{C?T("重试"):T()},V0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},W0);E("view",{},(N,C)=>{if(C)L(N,"secondary")},X0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","refresh")},Y0)},a0=(C,T)=>{C||K||U.emptyTitle?T(Y(D.emptyTitle)):T()},b0=(C,T)=>{C?T("交易日 09:00 更新，可稍后刷新。"):T()},c0=(C,T)=>{C?T("刷新"):T()},Z0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},a0);E("view",{},(N,C)=>{if(C)L(N,"secondary")},b0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","refresh")},c0)},d0,h0=(C,T)=>{C?T("股票"):T()},i0=(C,T)=>{C||K||Z(U.report,"stockCloseLabel")?T(Y(X(D.report).stockCloseLabel)):T()},j0=(C,T)=>{var $A=X(D.report).stockCloseLabel==="昨收";C||K||!!Z(U.report,"stockCloseLabel")||($A?undefined:undefined)?T(Y($A?"昨涨跌幅":"涨跌幅")):T()},k0=(C)=>{},l0=(C)=>{},g0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"ticker")},h0);E("text",{},(N,C)=>{if(C)L(N,"quote")},i0);E("text",{},(N,C)=>{if(C)L(N,"change")},j0);E("view",{},(N,C)=>{if(C)L(N,"signal")},k0);E("text",{},(N,C)=>{if(C)L(N,"arrow")},l0)},m0=(C,n0,o0,p0,q0,r0,T,E)=>{var v0=(C,T)=>{C||K||Z(p0,"name")?T(Y(X(n0).name)):T()},w0=(C,T)=>{C||K||Z(p0,"code")?T(Y(X(n0).code)):T()},u0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"item-name")},v0);E("text",{},(N,C)=>{if(C)L(N,"ticker-code")},w0)},y0=(C,T)=>{C||K||Z(p0,"closeText")?T(Y(X(n0).closeText)):T()},z0,B1=(C,T)=>{C||K||Z(p0,"closeDateText")?T(Y(X(n0).closeDateText)):T()},A1=(C,T,E)=>{if(z0===1){E("text",{},(N,C)=>{if(C)L(N,"feed-quote-date")},B1)}},x0=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"quote-value")},y0);z0=X(n0).closeDateText&&X(n0).closeLabel!=="昨收"?1:0;B(z0,A1)},D1=(C,T)=>{C||K||Z(p0,"changeText")?T(Y(X(n0).changeText)):T()},C1=(C,T,E)=>{E("text",{},(N,C)=>{if(C||K||!!Z(p0,"changeColor")||undefined)L(N,"quote-change change-value "+Y(X(n0).changeColor))},D1)},E1=(C,T)=>{C||K||Z(p0,"outlookLabel")?T(Y(X(n0).outlookLabel)):T()},F1=(C,T)=>{var $A=X(D.report).id&&X(n0).id;C||K||!!(Z(U.report,"id")||Z(p0,"id"))||($A?undefined:undefined)?T(Y($A?"›":"")):T()},t0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"ticker")},u0);E("view",{},(N,C)=>{if(C)L(N,"quote")},x0);E("view",{},(N,C)=>{if(C)L(N,"change")},C1);E("text",{},(N,C)=>{if(C||K||!!Z(p0,"outlookColor")||undefined)L(N,"signal direction "+Y(X(n0).outlookColor))},E1);E("text",{},(N,C)=>{if(C)L(N,"arrow")},F1)},G1,I1=(C,T)=>{C||K||Z(p0,"displayReason")?T(Y(X(n0).displayReason)):T()},H1=(C,T,E)=>{if(G1===1){E("view",{},(N,C)=>{if(C)L(N,"row-reason")},I1)}},J1,L1,N1=(C,T)=>{C||K||Z(p0,"reason")?T(Y(X(n0).reason)):T()},M1=(C,T,E)=>{if(L1===1){E("view",{},(N,C)=>{if(C)L(N,"row-reason")},N1)}},O1=(C,P1,Q1,R1,S1,T1,T,E)=>{var V1=(C,T)=>{C||K||Z(R1,"title")?T(Y(X(P1).title)):T()},W1,Y1=(C,T)=>{C||K||U.inlineSourceAction?T(Y(D.inlineSourceAction)):T()},X1=(C,T,E)=>{if(W1===1){E("button",{},(N,C)=>{if(C)L(N,"link-button inline-copy");if(C)O(N,"catchtap","copyInlineSource");if(C||K||Z(R1,"url"))R.d(N,"url",X(P1).url,!0)},Y1)}},U1=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"row-reason")},V1);W1=X(P1).url?1:0;B(W1,X1)};E("view",{},(N,C)=>{if(C)L(N,"inline-story")},U1);S1=undefined;R1=undefined},K1=(C,T,E,B,F)=>{if(J1===1){var $A=0;L1=X(n0).reason&&X(n0).reason!==X(X(X(n0).inlineSources)[$A]).title?1:0;B(L1,M1);F(X(n0).inlineSources,"key",C||K?undefined:Z(p0,"inlineSources"),[...r0,"inlineSources"],O1)}},s0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"row-main")},t0);G1=X(D.report).id&&X(n0).id&&X(n0).displayReason?1:0;B(G1,H1);J1=!X(D.report).id||!X(n0).id?1:0;B(J1,K1)};E("view",{},(N,C)=>{if(C)L(N,"feed-row");if(C)O(N,"bindtap","openItem");var $A=X(D.report).id&&X(n0).id;if(C||K||!!(Z(U.report,"id")||Z(p0,"id"))||($A?undefined:undefined))O(N,"role",$A?"button":"group");var $B=X(D.report).id&&X(n0).id;if(C||K||!!(Z(U.report,"id")||Z(p0,"id"))||($B?undefined:undefined))O(N,"tabindex",$B?0: -1);if(C||K||!!(Z(p0,"name")||Z(p0,"code")||Z(p0,"closeDateText")||Z(p0,"closeLabel")||Z(p0,"closeText")||Z(p0,"changeText")||Z(p0,"outlookLabel")||Z(p0,"displayReason"))||undefined)O(N,"aria-label",X(n0).name+" "+X(n0).code+" "+X(n0).closeDateText+" "+X(n0).closeLabel+" "+X(n0).closeText+" 涨跌幅 "+X(n0).changeText+" "+X(n0).outlookLabel+" "+X(n0).displayReason);if(C)R.d(N,"kind","stock",!0);if(C||K||Z(p0,"id"))R.d(N,"id",X(n0).id,!0)},s0);q0=undefined;p0=undefined},f0=(C,T,E,B,F)=>{E("view",{},(N,C)=>{if(C)L(N,"feed-columns");if(C)O(N,"aria-hidden","true")},g0);F(X(D.report).stocks,"key",C||K?undefined:Z(U.report,"stocks"),[0,"report","stocks"],m0)},o0=(C,T)=>{var $A=D.hasStocks;C||K||!!U.hasStocks||($A?undefined:undefined)?T(Y($A?"本期暂无自选股数据":"还没有关注股票")):T()},p0=(C,T)=>{var $A=D.hasStocks;C||K||!!U.hasStocks||($A?undefined:undefined)?T(Y($A?"刷新":"添加自选股")):T()},n0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},o0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");var $A=D.hasStocks;if(C||K||!!U.hasStocks||($A?undefined:undefined))O(N,"bindtap",$A?"refresh":"editPreferences")},p0)},e0=(C,T,E)=>{if(d0===1){E("view",{},(N,C)=>{if(C)L(N,"feed")},f0)}else{E("view",{},(N,C)=>{if(C)L(N,"state")},n0)}},q0,t0=(C,u0,v0,w0,x0,y0,T,E)=>{var B1=(C,T)=>{C||K||Z(w0,"name")?T(Y(X(u0).name)):T()},C1,E1=(C,T)=>{C||K||!!Z(Z(w0,"news"),"length")||undefined?T(Y(Y(X(X(u0).news).length)+" 条消息")):T()},D1=(C,T,E)=>{if(C1===1){E("text",{},(N,C)=>{if(C)L(N,"news-count")},E1)}},F1,H1=(C,T)=>{C?T("›"):T()},G1=(C,T,E)=>{if(F1===1){E("text",{},(N,C)=>{if(C)L(N,"arrow")},H1)}},A1=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"item-name")},B1);C1=X(X(u0).news).length?1:0;B(C1,D1);F1=X(D.report).id&&X(u0).id?1:0;B(F1,G1)},I1,K1=(C,T)=>{C||K||Z(w0,"displaySummary")?T(Y(X(u0).displaySummary)):T()},J1=(C,T,E)=>{if(I1===1){E("view",{},(N,C)=>{if(C)L(N,"row-reason")},K1)}},L1,N1,P1=(C,T)=>{C||K||Z(w0,"summary")?T(Y(X(u0).summary)):T()},O1=(C,T,E)=>{if(N1===1){E("view",{},(N,C)=>{if(C)L(N,"row-reason")},P1)}},Q1=(C,R1,S1,T1,U1,V1,T,E)=>{var X1=(C,T)=>{C||K||Z(T1,"title")?T(Y(X(R1).title)):T()},Y1,a1=(C,T)=>{C||K||U.inlineSourceAction?T(Y(D.inlineSourceAction)):T()},Z1=(C,T,E)=>{if(Y1===1){E("button",{},(N,C)=>{if(C)L(N,"link-button inline-copy");if(C)O(N,"catchtap","copyInlineSource");if(C||K||Z(Z(T1,"source"),"url"))R.d(N,"url",X(X(R1).source).url,!0)},a1)}},W1=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"row-reason")},X1);Y1=X(X(R1).source).url?1:0;B(Y1,Z1)};E("view",{},(N,C)=>{if(C)L(N,"inline-story")},W1);U1=undefined;T1=undefined},M1=(C,T,E,B,F)=>{if(L1===1){var $A=0;N1=X(u0).summary&&X(u0).summary!==X(X(X(u0).inlineNews)[$A]).title?1:0;B(N1,O1);F(X(u0).inlineNews,"id",C||K?undefined:Z(w0,"inlineNews"),[...y0,"inlineNews"],Q1)}},z0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"sector-main")},A1);I1=X(D.report).id&&X(u0).id&&X(u0).displaySummary?1:0;B(I1,J1);L1=!X(D.report).id||!X(u0).id?1:0;B(L1,M1)};E("view",{},(N,C)=>{if(C)L(N,"feed-row");if(C)O(N,"bindtap","openItem");var $A=X(D.report).id&&X(u0).id;if(C||K||!!(Z(U.report,"id")||Z(w0,"id"))||($A?undefined:undefined))O(N,"role",$A?"button":"group");var $B=X(D.report).id&&X(u0).id;if(C||K||!!(Z(U.report,"id")||Z(w0,"id"))||($B?undefined:undefined))O(N,"tabindex",$B?0: -1);if(C)R.d(N,"kind","sector",!0);if(C||K||Z(w0,"id"))R.d(N,"id",X(u0).id,!0)},z0);x0=undefined;w0=undefined},s0=(C,T,E,B,F)=>{F(X(D.report).sectors,"key",C||K?undefined:Z(U.report,"sectors"),[0,"report","sectors"],t0)},v0=(C,T)=>{var $A=D.hasSectors;C||K||!!U.hasSectors||($A?undefined:undefined)?T(Y($A?"本期暂无板块数据":"还没有关注板块")):T()},w0=(C,T)=>{var $A=D.hasSectors;C||K||!!U.hasSectors||($A?undefined:undefined)?T(Y($A?"刷新":"添加板块")):T()},u0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},v0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");var $A=D.hasSectors;if(C||K||!!U.hasSectors||($A?undefined:undefined))O(N,"bindtap",$A?"refresh":"editPreferences");if(C)R.d(N,"tab","sectors",!0)},w0)},r0=(C,T,E)=>{if(q0===1){E("view",{},(N,C)=>{if(C)L(N,"feed")},s0)}else{E("view",{},(N,C)=>{if(C)L(N,"state")},u0)}},T0=(C,T,E,B)=>{if(S0===1){E("view",{},(N,C)=>{if(C)L(N,"state")},U0)}else if(S0===2){E("view",{},(N,C)=>{if(C)L(N,"state")},V0)}else if(S0===3){E("view",{},(N,C)=>{if(C)L(N,"state")},Z0)}else if(S0===4){d0=X(X(D.report).stocks).length?1:0;B(d0,e0)}else{q0=X(X(D.report).sectors).length?1:0;B(q0,r0)}},b=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"brief-top")},c);j=D.error&&X(D.report).hasContent?1:D.notice?2:0;B(j,k);p=D.focus?1:0;B(p,q);v=D.market?1:0;B(v,w);E("view",{},(N,C)=>{if(C)L(N,"tabs brief-tabs")},O0);S0=D.loading?1:D.error&&!X(D.report).hasContent?2:!X(D.report).hasContent?3:D.tab==="stocks"?4:0;B(S0,T0)},a=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"screen brief")},b);C=!1;U=Object.create(null);K=!1};A=A||{"updateText":new Array(2)};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();G["pages/picker/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,b=(C)=>{},d,f=(C,T)=>{C?T("保存后，当前早报即时更新。"):T()},i=(C,T)=>{var $A=D.activeTab==="sectors";C||K||!!(U.activeTab||($A?undefined:undefined))||undefined?T(Y("第 "+Y($A?"1":"2")+" 步，共 2 步")):T()},j=(C,T)=>{var $A=D.activeTab==="sectors";C||K||!!U.activeTab||($A?undefined:undefined)?T(Y($A?"想关注哪些板块？":"想关注哪些股票？")):T()},h=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"picker-step")},i);E("view",{},(N,C)=>{if(C)L(N,"picker-title")},j)},k,m=(C,T)=>{var $A=D.sectorCount;C||K||!!U.sectorCount||($A?undefined:undefined)?T(Y($A?"继续选股票":"直接搜股票")):T()},l=(C,T,E)=>{if(k===1){E("button",{},(N,C)=>{if(C)L(N,"link-button picker-shortcut");if(C)O(N,"bindtap","openStockSearch")},m)}},g=(C,T,E,B)=>{E("view",{},(N,C)=>{},h);k=D.activeTab==="sectors"?1:0;B(k,l)},e=(C,T,E)=>{if(d===1){E("view",{},(N,C)=>{if(C)L(N,"picker-intro")},f)}else{E("view",{},(N,C)=>{if(C)L(N,"picker-guide")},g)}},o=(C,p,q,r,s,t,T,E)=>{var v,x=(C,T)=>{var $A=p==="stocks";C||K||!!r||($A?U.stockCount:U.sectorCount)?T(Y($A?D.stockCount:D.sectorCount)):T()},w=(C,T,E)=>{if(v===1){E("text",{},(N,C)=>{if(C)L(N,"tab-count")},x)}},u=(C,T,E,B)=>{var $A=p==="stocks";C||K||!!r||($A?undefined:undefined)?T(Y($A?"自选股":"板块")):T();var $B=p==="stocks";v=($B?D.stockCount:D.sectorCount)?1:0;B(v,w)};E("button",{},(N,C)=>{var $A=D.activeTab===p;if(C||K||!!(U.activeTab||r||($A?undefined:undefined))||undefined)L(N,"tab "+Y($A?"active":""));if(C)O(N,"bindtap","switchTab");if(C||K||r)R.d(N,"tab",p,!0)},u);s=undefined;r=undefined},p=(C)=>{},n=(C,T,E,B,F)=>{var $A=D.editing;F($A?["stocks","sectors"]:["sectors","stocks"],"*this",C||K?undefined:!!U.editing||($A?Q.a([]):Q.a([])),null,o);E("view",{},(N,C)=>{var $C=D.editing;var $B=D.activeTab===($C?"sectors":"stocks");if(C||K||!!(U.activeTab||U.editing||($C?undefined:undefined)||($B?undefined:undefined))||undefined)L(N,"tab-indicator "+Y($B?"tab-indicator-right":""));if(C)O(N,"aria-hidden","true")},p)},q,s=(C,T)=>{C?T("正在加载选项…"):T()},u=(C,T)=>{C?T("加载失败"):T()},v=(C,T)=>{C||K||U.error?T(Y(D.error)):T()},w=(C,T)=>{C?T("重试"):T()},t=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},u);E("view",{},(N,C)=>{if(C)L(N,"secondary")},v);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","loadOptions")},w)},x,A0=(C)=>{},B0=(C)=>{},C0,E0=(C,T)=>{C?T("×"):T()},D0=(C,T,E)=>{if(C0===1){E("button",{},(N,C)=>{if(C)L(N,"clear-search");if(C)O(N,"bindtap","clearSearch");if(C)O(N,"aria-label","清除搜索")},E0)}},z=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"search-icon")},A0);E("input",{},(N,C)=>{if(C)L(N,"search-input");if(C||K||U.query)O(N,"value",D.query);if(C||K||U.searchFocused)O(N,"focus",D.searchFocused);if(C)O(N,"bindblur","blurSearch");var $A=D.activeTab==="stocks";if(C||K||!!U.activeTab||($A?undefined:undefined))O(N,"placeholder",$A?"搜索股票名称或代码":"搜索板块名称");if(C)O(N,"placeholder-class","search-placeholder");if(C)O(N,"confirm-type","search")},B0);C0=D.query?1:0;B(C0,D0)},y=(C,T,E)=>{if(x===1){E("view",{},(N,C)=>{if(C)L(N,"search")},z)}},F0,I0=(C,J0,K0,L0,M0,N0,T,E)=>{var Q0=(C,T)=>{C||K||Z(L0,"name")?T(Y(X(J0).name)):T()},R0,T0=(C,T)=>{C||K||Z(L0,"code")?T(Y(X(J0).code)):T()},S0=(C,T,E)=>{if(R0===1){E("text",{},(N,C)=>{if(C)L(N,"choice-code")},T0)}},P0=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"choice-name")},Q0);R0=X(J0).code?1:0;B(R0,S0)},U0=(C,T)=>{var $A=X(J0).selected;C||K||!!Z(L0,"selected")||($A?undefined:undefined)?T(Y($A?"✓":"")):T()},O0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"choice-copy")},P0);E("text",{},(N,C)=>{var $A=X(J0).selected;if(C||K||!!(Z(L0,"selected")||($A?undefined:undefined))||undefined)L(N,"checkmark "+Y($A?"checked":""));if(C)O(N,"aria-hidden","true")},U0)};E("view",{},(N,C)=>{if(C)L(N,"choice");if(C)O(N,"bindtap","toggle");if(C)O(N,"hover-class","choice-pressed");if(C)O(N,"role","button");if(C)O(N,"tabindex","0");var $A=X(J0).selected;if(C||K||!!(Z(L0,"name")||Z(L0,"selected")||($A?undefined:undefined))||undefined)O(N,"aria-label",Y(X(J0).name)+"，"+Y($A?"已选":"未选"));if(C||K||Z(L0,"id"))R.d(N,"id",X(J0).id,!0);if(C||K||U.activeTab)R.d(N,"tab",D.activeTab,!0)},O0);M0=undefined;L0=undefined},H0=(C,T,E,B,F)=>{F(D.items,"id",C||K?undefined:U.items,[0,"items"],I0)},K0=(C,T)=>{var $A=D.activeTab==="stocks";C||K||!!U.activeTab||($A?undefined:undefined)?T(Y($A?"股票目录暂未返回":"板块目录暂未返回")):T()},L0=(C,T)=>{C?T("重新加载"):T()},J0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},K0);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","loadOptions")},L0)},N0=(C,T)=>{var $A=D.activeTab==="stocks";C||K||!!U.activeTab||($A?undefined:undefined)?T(Y($A?"没找到相关股票":"没找到相关板块")):T()},O0,Q0=(C,T)=>{var $A=D.activeTab==="stocks";C||K||!!U.activeTab||($A?undefined:undefined)?T(Y($A?"试试股票简称或六位代码":"试试更短的板块名称")):T()},P0=(C,T,E)=>{if(O0===1){E("view",{},(N,C)=>{if(C)L(N,"secondary")},Q0)}},M0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},N0);O0=D.query?1:0;B(O0,P0)},G0=(C,T,E)=>{if(F0===1){E("view",{},(N,C)=>{if(C)L(N,"choices")},H0)}else if(F0===2){E("view",{},(N,C)=>{if(C)L(N,"state")},J0)}else{E("view",{},(N,C)=>{if(C)L(N,"state")},M0)}},r=(C,T,E,B)=>{if(q===1){E("view",{},(N,C)=>{if(C)L(N,"state")},s)}else if(q===2){E("view",{},(N,C)=>{if(C)L(N,"state")},t)}else{x=!D.catalogEmpty?1:0;B(x,y);F0=X(D.items).length?1:D.catalogEmpty?2:0;B(F0,G0)}},c=(C,T,E,B)=>{d=D.editing?1:0;B(d,e);E("view",{},(N,C)=>{if(C)L(N,"tabs picker-tabs")},n);q=D.loading?1:D.error?2:0;B(q,r)},S0,U0=(C,T)=>{C||K||!!(U.stockCount||U.sectorCount)||undefined?T(Y("已选 "+Y(D.stockCount)+" 只股票 · "+Y(D.sectorCount)+" 个板块")):T()},V0=(C,T)=>{C?T("尚未选择"):T()},T0=(C,T,E)=>{if(S0===1){E("button",{},(N,C)=>{if(C)L(N,"selected-line selected-trigger");if(C)O(N,"bindtap","openSelected");if(C||K||!!(U.loading||U.saving||U.error)||undefined)O(N,"disabled",!!(D.loading||D.saving||!!D.error));if(C||K||!!(U.stockCount||U.sectorCount)||undefined)O(N,"aria-label","查看已选关注，"+Y(D.stockCount)+" 只股票，"+Y(D.sectorCount)+" 个板块")},U0)}else{E("view",{},(N,C)=>{if(C)L(N,"selected-line")},V0)}},W0=(C,T)=>{var $A=D.editing;C||K||!!U.editing||($A?undefined:undefined)?T(Y($A?"保存关注":"开始看早报")):T()},R0=(C,T,E,B)=>{S0=D.total?1:0;B(S0,T0);E("button",{},(N,C)=>{if(C)L(N,"button-primary picker-save");if(C||K||!!(U.total||U.loading||U.saving||U.error)||undefined)O(N,"disabled",!!(!D.total||D.loading||D.saving||D.error));if(C||K||U.saving)O(N,"loading",D.saving);if(C)O(N,"bindtap","save")},W0)},X0,Z0=(C)=>{},c0=(C,T)=>{C?T("已选关注"):T()},d0=(C,T)=>{C?T("完成"):T()},b0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"selected-title")},c0);E("button",{},(N,C)=>{if(C)L(N,"link-button selected-action");if(C)O(N,"bindtap","closeSelected")},d0)},f0=(C,g0,h0,i0,j0,k0,T,E)=>{var n0=(C,T)=>{C||K||Z(i0,"name")?T(Y(X(g0).name)):T()},o0=(C,T)=>{var $A=X(g0).tab==="stocks";C||K||!!Z(i0,"tab")||($A?Z(i0,"code"):undefined)?T(Y($A?X(g0).code:"板块")):T()},m0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"choice-name")},n0);E("text",{},(N,C)=>{if(C)L(N,"choice-code")},o0)},p0=(C,T)=>{C?T("移除"):T()},l0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"choice-copy")},m0);E("button",{},(N,C)=>{if(C)L(N,"link-button selected-action remove-selection");if(C)O(N,"bindtap","removeSelected");if(C||K||!!Z(i0,"name")||undefined)O(N,"aria-label","移除"+Y(X(g0).name));if(C||K||Z(i0,"tab"))R.d(N,"tab",X(g0).tab,!0);if(C||K||Z(i0,"id"))R.d(N,"id",X(g0).id,!0)},p0)};E("view",{},(N,C)=>{if(C)L(N,"selected-row")},l0);j0=undefined;i0=undefined},e0=(C,T,E,B,F)=>{F(D.selectedItems,"key",C||K?undefined:U.selectedItems,[0,"selectedItems"],f0)},a0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"selected-head")},b0);E("scroll-view",{},(N,C)=>{if(C)L(N,"selected-list");if(C)O(N,"scroll-y",true)},e0)},Y0=(C,T,E)=>{if(X0===1){E("view",{},(N,C)=>{if(C)L(N,"selected-backdrop");if(C)O(N,"bindtap","closeSelected");if(C)O(N,"aria-hidden","true")},Z0);E("view",{},(N,C)=>{if(C)L(N,"selected-sheet")},a0)}},a=(C,T,E,B)=>{E("page-meta",{},(N,C)=>{var $A=X(D.selectedItems).length;if(C||K||!!Z(U.selectedItems,"length")||($A?undefined:undefined))O(N,"page-style",$A?"overflow: hidden;":"")},b);E("view",{},(N,C)=>{if(C)L(N,"screen picker");if(C||K||!!Z(U.selectedItems,"length")||undefined)O(N,"aria-hidden",!!X(D.selectedItems).length)},c);E("view",{},(N,C)=>{if(C)L(N,"picker-footer");if(C||K||!!Z(U.selectedItems,"length")||undefined)O(N,"aria-hidden",!!X(D.selectedItems).length)},R0);X0=X(D.selectedItems).length?1:0;B(X0,Y0);C=!1;U=Object.create(null);K=!1};A=A||{};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();G["pages/detail/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,c,e=(C,T)=>{C?T("正在加载详情…"):T()},g=(C,T)=>{C||K||!!U.error||undefined?T(Y(D.error||"这条早报暂不可见")):T()},h,j=(C,T)=>{C?T("重试"):T()},i=(C,T,E)=>{if(h===1){E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","load")},j)}},k=(C,T)=>{C?T("返回早报"):T()},f=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},g);h=D.error&&D.kind?1:0;B(h,i);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","goBack")},k)},l,o=(C,T)=>{C||K||!!(U.dateText||U.updateText)||undefined?T(Y(Y(D.dateText)+" "+Y(D.updateText))):T()},n=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"overline")},o)},m=(C,T,E)=>{if(l===1){E("view",{},(N,C)=>{if(C)L(N,"detail-meta")},n)}},p=(C,T)=>{C||K||Z(U.item,"name")?T(Y(X(D.item).name)):T()},q,t=(C,T)=>{C||K||Z(U.item,"code")?T(Y(X(D.item).code)):T()},u,x=(C,T)=>{C||K||!!Z(U.item,"closeLabel")||undefined?T(Y(Y(X(D.item).closeLabel)+" ")):T()},w=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"muted")},x);C||K||Z(U.item,"closeText")?T(Y(X(D.item).closeText)):T()},v=(C,T,E)=>{if(u===1){E("text",{},(N,C)=>{if(C)L(N,"stock-quote")},w)}},y,A0=(C,T)=>{C||K||Z(U.item,"changeText")?T(Y(X(D.item).changeText)):T()},z=(C,T,E)=>{if(y===1){E("text",{},(N,C)=>{if(C||K||!!Z(U.item,"changeColor")||undefined)L(N,"quote-change stock-change "+Y(X(D.item).changeColor))},A0)}},B0,D0=(C,T)=>{C||K||Z(U.item,"outlookLabel")?T(Y(X(D.item).outlookLabel)):T()},C0=(C,T,E)=>{if(B0===1){E("view",{},(N,C)=>{if(C||K||!!Z(U.item,"outlookColor")||undefined)L(N,"direction "+Y(X(D.item).outlookColor))},D0)}},s=(C,T,E,B)=>{E("text",{},(N,C)=>{if(C)L(N,"muted")},t);u=X(D.item).closeText!=="—"?1:0;B(u,v);y=X(D.item).changeText!=="—"?1:0;B(y,z);B0=X(D.item).outlookLabel!=="--"?1:0;B(B0,C0)},r=(C,T,E)=>{if(q===1){E("view",{},(N,C)=>{if(C)L(N,"stock-meta")},s)}},E0,H0,J0=(C,T)=>{C||K||!!Z(U.item,"priceSource")||undefined?T(Y(" · "+Y(X(D.item).priceSource))):T()},I0=(C,T,E)=>{if(H0===1){E("text",{},(N,C)=>{},J0)}},G0=(C,T,E,B)=>{C||K||!!Z(U.item,"closeDate")||undefined?T(Y("\n      收盘日期 "+Y(X(D.item).closeDate))):T();H0=X(D.item).priceSource?1:0;B(H0,I0)},F0=(C,T,E)=>{if(E0===1){E("view",{},(N,C)=>{if(C)L(N,"quote-date")},G0)}},K0,N0=(C,T)=>{var $A=D.kind==="sector";C||K||!!U.kind||($A?undefined:undefined)?T(Y($A?"板块要点":"盘前要点")):T()},O0,Q0=(C,T)=>{C||K||Z(U.item,"lead")?T(Y(X(D.item).lead)):T()},P0=(C,T,E)=>{if(O0===1){E("view",{},(N,C)=>{if(C)L(N,"lead")},Q0)}},R0,T0=(C,T)=>{C||K||Z(U.item,"explanation")?T(Y(X(D.item).explanation)):T()},S0=(C,T,E)=>{if(R0===1){E("view",{},(N,C)=>{if(C)L(N,"explanation")},T0)}},M0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},N0);O0=X(D.item).lead?1:0;B(O0,P0);R0=X(D.item).explanation?1:0;B(R0,S0)},L0=(C,T,E)=>{if(K0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},M0)}},U0,X0=(C,T)=>{C||K||Z(Z(U.item,"marketSnapshot"),"label")?T(Y(X(X(D.item).marketSnapshot).label)):T()},Y0,a0=(C,T)=>{var $A=X(X(D.item).marketSnapshot).sharedDate&&X(X(D.item).marketSnapshot).publisher;C||K||!!(Z(Z(U.item,"marketSnapshot"),"sharedDate")||Z(Z(U.item,"marketSnapshot"),"sharedDate")||Z(Z(U.item,"marketSnapshot"),"publisher")||($A?undefined:undefined)||Z(Z(U.item,"marketSnapshot"),"publisher"))||undefined?T(Y(Y(X(X(D.item).marketSnapshot).sharedDate)+Y($A?" · ":"")+Y(X(X(D.item).marketSnapshot).publisher))):T()},Z0=(C,T,E)=>{if(Y0===1){E("view",{},(N,C)=>{if(C)L(N,"quote-date")},a0)}},c0=(C,d0,e0,f0,g0,h0,T,E)=>{var k0=(C,T)=>{C||K||Z(f0,"name")?T(Y(X(d0).name)):T()},l0,o0,q0=(C,T)=>{var $A=X(d0).code;C||K||!!(Z(f0,"code")||($A?undefined:undefined)||Z(f0,"closeDateText"))||undefined?T(Y(Y($A?" · ":"")+Y(X(d0).closeDateText))):T()},p0=(C,T,E)=>{if(o0===1){E("text",{},(N,C)=>{},q0)}},n0=(C,T,E,B)=>{C||K||Z(f0,"code")?T(Y(X(d0).code)):T();o0=!X(X(D.item).marketSnapshot).sharedDate&&X(d0).closeDateText?1:0;B(o0,p0)},m0=(C,T,E)=>{if(l0===1){E("view",{},(N,C)=>{if(C)L(N,"source-meta")},n0)}},j0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"source-title")},k0);l0=X(d0).code||!X(X(D.item).marketSnapshot).sharedDate&&X(d0).closeDateText?1:0;B(l0,m0)},r0,t0=(C,T)=>{C||K||Z(f0,"closeText")?T(Y(X(d0).closeText)):T()},s0=(C,T,E)=>{if(r0===1){E("text",{},(N,C)=>{if(C)L(N,"stock-quote")},t0)}},u0,x0=(C,T)=>{C||K||Z(f0,"changeText")?T(Y(X(d0).changeText)):T()},w0=(C,T,E)=>{E("text",{},(N,C)=>{if(C||K||!!Z(f0,"changeColor")||undefined)L(N,"quote-change stock-change "+Y(X(d0).changeColor))},x0)},v0=(C,T,E)=>{if(u0===1){E("view",{},(N,C)=>{if(C)L(N,"representative-change")},w0)}},i0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"source-text")},j0);r0=X(d0).closeText!=="—"?1:0;B(r0,s0);u0=X(d0).changeText!=="—"?1:0;B(u0,v0)};E("view",{},(N,C)=>{if(C)L(N,"source source-link representative-stock")},i0);g0=undefined;f0=undefined},b0=(C,T,E,B,F)=>{F(X(X(D.item).marketSnapshot).stocks,"key",C||K?undefined:Z(Z(U.item,"marketSnapshot"),"stocks"),[0,"item","marketSnapshot","stocks"],c0)},W0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},X0);Y0=X(X(D.item).marketSnapshot).sharedDate||X(X(D.item).marketSnapshot).publisher?1:0;B(Y0,Z0);E("view",{},(N,C)=>{if(C)L(N,"source-list")},b0)},V0=(C,T,E)=>{if(U0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},W0)}},d0=(C,e0,f0,g0,h0,i0,T,E,B)=>{var j0,m0=(C,T)=>{C||K||Z(g0,"title")?T(Y(X(e0).title)):T()},o0=(C,p0,q0,r0,s0,t0,T,E)=>{var w0=(C,T)=>{C||K||Z(r0,"title")?T(Y(X(p0).title)):T()},x0,z0=(C,T)=>{C||K||Z(Z(r0,"source"),"byline")?T(Y(X(X(p0).source).byline)):T()},y0=(C,T,E)=>{if(x0===1){E("view",{},(N,C)=>{if(C)L(N,"source-meta")},z0)}},A1,C1=(C,T)=>{C||K||Z(r0,"summary")?T(Y(X(p0).summary)):T()},B1=(C,T,E)=>{if(A1===1){E("view",{},(N,C)=>{if(C)L(N,"news-summary")},C1)}},v0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"source-title")},w0);x0=X(X(p0).source).byline?1:0;B(x0,y0);A1=X(p0).summary?1:0;B(A1,B1)},D1,F1=(C,T)=>{C?T("›"):T()},E1=(C,T,E)=>{if(D1===1){E("text",{},(N,C)=>{if(C)L(N,"arrow")},F1)}},u0=(C,T,E,B)=>{E("view",{},(N,C)=>{if(C)L(N,"source-text")},v0);D1=X(X(p0).source).id?1:0;B(D1,E1)};E("view",{},(N,C)=>{if(C)L(N,"source source-link");if(C)O(N,"bindtap","openSource");var $A=X(X(p0).source).id;if(C||K||!!Z(Z(r0,"source"),"id")||($A?undefined:undefined))O(N,"role",$A?"button":"group");var $B=X(X(p0).source).id;if(C||K||!!Z(Z(r0,"source"),"id")||($B?undefined:undefined))O(N,"tabindex",$B?0: -1);if(C||K||Z(Z(r0,"source"),"id"))R.d(N,"sourceId",X(X(p0).source).id,!0)},u0);s0=undefined;r0=undefined},n0=(C,T,E,B,F)=>{F(X(e0).rows,"id",C||K?undefined:Z(g0,"rows"),[...i0,"rows"],o0)},l0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},m0);E("view",{},(N,C)=>{if(C)L(N,"source-list")},n0)},k0=(C,T,E)=>{if(j0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},l0)}};j0=X(X(e0).rows).length?1:0;B(j0,k0);h0=undefined;g0=undefined},e0,h0=(C,T)=>{C?T("相关自选股"):T()},j0=(C,k0,l0,m0,n0,o0,T,E)=>{var q0=(C,T)=>{C||K||Z(m0,"name")?T(Y(X(k0).name)):T()},r0=(C,T)=>{C||K||Z(m0,"code")?T(Y(X(k0).code)):T()},s0=(C,T)=>{C?T("›"):T()},p0=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"source-title")},q0);E("text",{},(N,C)=>{if(C)L(N,"source-meta after-title")},r0);E("text",{},(N,C)=>{if(C)L(N,"arrow")},s0)};E("button",{},(N,C)=>{if(C)L(N,"related-stock source");if(C)O(N,"bindtap","openStock");if(C||K||Z(m0,"id"))R.d(N,"id",X(k0).id,!0)},p0);n0=undefined;m0=undefined},i0=(C,T,E,B,F)=>{F(X(D.item).relatedStocks,"id",C||K?undefined:Z(U.item,"relatedStocks"),[0,"item","relatedStocks"],j0)},g0=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"section-title")},h0);E("view",{},(N,C)=>{if(C)L(N,"source-list")},i0)},f0=(C,T,E)=>{if(e0===1){E("view",{},(N,C)=>{if(C)L(N,"detail-section")},g0)}},d=(C,T,E,B,F)=>{if(c===1){E("view",{},(N,C)=>{if(C)L(N,"state")},e)}else if(c===2){E("view",{},(N,C)=>{if(C)L(N,"state")},f)}else{l=D.dateText||D.updateText?1:0;B(l,m);E("view",{},(N,C)=>{if(C)L(N,"title detail-title")},p);q=D.kind==="stock"&&(X(D.item).code||X(D.item).closeText!=="—"||X(D.item).changeText!=="—"||X(D.item).outlookLabel!=="--")?1:0;B(q,r);E0=D.kind==="stock"&&X(D.item).closeDate?1:0;B(E0,F0);K0=X(D.item).showLead?1:0;B(K0,L0);U0=D.kind==="sector"&&X(D.item).marketSnapshot&&X(X(X(D.item).marketSnapshot).stocks).length?1:0;B(U0,V0);F(X(D.item).sourceGroups,"title",C||K?undefined:Z(U.item,"sourceGroups"),[0,"item","sourceGroups"],d0);e0=D.kind==="sector"&&X(X(D.item).relatedStocks).length?1:0;B(e0,f0)}},b=(C,T,E,B)=>{c=D.loading?1:D.error||!D.item?2:0;B(c,d)},a=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"screen detail")},b);C=!1;U=Object.create(null);K=!1};A=A||{};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();G["pages/source/index"]=(()=>{var H={};var S;var I=(P)=>{if(!S)S=Object.assign({},H);return S[P]};H[""]=(R,C,D,U,A)=>{if(typeof R.setEventListenerWrapper==='function')R.setEventListenerWrapper(Q.C);var L=R.c,M=R.m,O=R.r,K=U===true,c,e=(C,T)=>{C?T("正在加载消息…"):T()},g=(C,T)=>{C||K||U.error?T(Y(D.error)):T()},h=(C,T)=>{C?T("重试"):T()},f=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"state-title")},g);E("button",{},(N,C)=>{if(C)L(N,"link-button state-action");if(C)O(N,"bindtap","load")},h)},i=(C,T)=>{C||K||!!Z(U.entry,"category")||undefined?T(Y(X(D.entry).category||"参考消息")):T()},j=(C,T)=>{C||K||Z(U.entry,"title")?T(Y(X(D.entry).title)):T()},k,m=(C,T)=>{C||K||Z(U.entry,"byline")?T(Y(X(D.entry).byline)):T()},l=(C,T,E)=>{if(k===1){E("view",{},(N,C)=>{if(C)L(N,"article-byline")},m)}},n,p=(C,T)=>{C||K||Z(U.entry,"summary")?T(Y(X(D.entry).summary)):T()},o=(C,T,E)=>{if(n===1){E("view",{},(N,C)=>{if(C)L(N,"article-intro")},p)}},q,t=(C,u,v,w,x,y,T,E)=>{var A0=(C,T)=>{C||K||Z(w,"label")?T(Y(X(u).label)):T()},B0=(C,T)=>{C||K||Z(w,"value")?T(Y(X(u).value)):T()},z=(C,T,E)=>{E("text",{},(N,C)=>{if(C)L(N,"fact-label")},A0);E("text",{},(N,C)=>{if(C)L(N,"fact-value")},B0)};E("view",{},(N,C)=>{if(C)L(N,"fact")},z);x=undefined;w=undefined},s=(C,T,E,B,F)=>{F(X(D.entry).facts,"label",C||K?undefined:Z(U.entry,"facts"),[0,"entry","facts"],t)},r=(C,T,E)=>{if(q===1){E("view",{},(N,C)=>{if(C)L(N,"facts")},s)}},u,x=(C,T)=>{C?T("复制原文链接"):T()},w=(C,T,E)=>{E("button",{},(N,C)=>{if(C)L(N,"link-button article-copy");if(C)O(N,"bindtap","copySource")},x)},v=(C,T,E)=>{if(u===1){E("view",{},(N,C)=>{if(C)L(N,"article-actions")},w)}},d=(C,T,E,B)=>{if(c===1){E("view",{},(N,C)=>{if(C)L(N,"state")},e)}else if(c===2){E("view",{},(N,C)=>{if(C)L(N,"state")},f)}else if(c===3){E("view",{},(N,C)=>{if(C)L(N,"overline")},i);E("view",{},(N,C)=>{if(C)L(N,"title article-title")},j);k=X(D.entry).byline?1:0;B(k,l);n=X(D.entry).summary?1:0;B(n,o);q=X(X(D.entry).facts).length?1:0;B(q,r);u=X(D.entry).url?1:0;B(u,v)}},b=(C,T,E,B)=>{c=D.loading?1:D.error?2:D.entry?3:0;B(c,d)},a=(C,T,E)=>{E("view",{},(N,C)=>{if(C)L(N,"screen article")},b);C=!1;U=Object.create(null);K=!1};A=A||{};return {C:a,B:A}};return Object.assign(function(R){return H[R]},{_:H})})();return G})();
 const factories = {
 "services/config": function(module) {
 module.exports = serviceConfig
 },
 "pages/brief/index": function(module) {
 const api = load("services/api")
-const { nextReleaseAt, publishedAt, reportDateAt, formatReportDate, formatBeijing } = load("utils/time")
-const { formatNumber, changeView, stockView, sourceView, detailUrl, sourceUrl } = load("utils/presentation")
-const { focusView } = load("utils/brief-focus")
+const { nextReleaseAt, publishedAt, reportDateAt } = load("utils/time")
+const { detailUrl, sourceUrl, sourceLink, copySourceLink } = load("utils/presentation")
+const { reportRecord, rememberReport } = load("utils/report")
 
-function marketView(overview) {
-  if (!overview) return null
-  const indices = (overview.indices || []).filter(index =>
-    Number.isFinite(index.close) && Number.isFinite(index.changePct)
-  ).map(index => ({
-    ...index,
-    closeText: formatNumber(index.close),
-    ...changeView(index.changePct)
-  }))
-  const news = (overview.news || []).map(item => {
-    const impact = item.impact || {}
-    const target = typeof impact.target === 'string' ? impact.target.trim() : ''
-    const positive = impact.direction === 'positive'
-    const negative = impact.direction === 'negative'
-    return {
-      ...sourceView(item),
-      impactText: target && (positive || negative) ? target + (positive ? '利好' : '利空') : '',
-      impactColor: positive ? 'up' : 'down'
-    }
-  })
-  if (!indices.length && !news.length) return null
-  return {
-    indices, news,
-    closeLabel: overview.closeDate ? formatReportDate(overview.closeDate).split(' · ')[0] + ' · 昨收' : '昨收'
-  }
+function selectedIds(ids) {
+  return Array.isArray(ids) ? ids.filter(id => typeof id === 'string' && id.trim()).sort() : []
+}
+
+function isOlderEdition(report, now) {
+  return Boolean(!api.isDemo && report && report.date && report.date < reportDateAt(now))
+}
+
+function openInlineSource(url) {
+  if (!sourceLink(url)) return
+  if (typeof wx.openExternalSource === 'function') wx.openExternalSource(url)
+  else copySourceLink(url)
 }
 
 Page({
@@ -50,7 +37,10 @@ Page({
     market: null,
     showAllMarketNews: false,
     dateText: '',
-    updateText: ''
+    updateText: '',
+    notice: '',
+    emptyTitle: '',
+    inlineSourceAction: typeof wx.openExternalSource === 'function' ? '打开原文' : '复制链接'
   },
 
   onShow() {
@@ -87,19 +77,38 @@ Page({
     try {
       const profile = await api.getProfile()
       if (this.inFlight !== request) return
-      if (!profile) {
+      if (profile === null) {
+        rememberReport(null)
         wx.redirectTo({ url: '/pages/picker/index' })
         return
       }
+      if (!profile || (!Array.isArray(profile.stockIds) && !Array.isArray(profile.sectorIds))) {
+        throw new Error('暂未取得关注设置，请刷新重试。')
+      }
+      const stockIds = selectedIds(profile.stockIds)
+      const sectorIds = selectedIds(profile.sectorIds)
+      const preferenceKey = JSON.stringify([stockIds, sectorIds])
+      if (this.preferenceKey !== preferenceKey) {
+        this.preferenceKey = preferenceKey
+        rememberReport(null)
+        if (this.data.report) {
+          this.setData({ loading: true, report: null, market: null, focus: null, notice: '', dateText: '', updateText: '' })
+        }
+      }
       const latest = await api.getLatestBrief()
       if (this.inFlight !== request) return
-      const report = latest ? { ...latest, stocks: latest.stocks.map(stockView) } : null
-      const market = marketView(report && report.marketOverview)
-      const sameEdition = report && this.data.report && report.id === this.data.report.id
-      const hasStocks = Boolean(profile.stockIds && profile.stockIds.length)
-      const hasSectors = Boolean(profile.sectorIds && profile.sectorIds.length)
+      const incoming = reportRecord(latest, api.isDemo)
+      const previous = this.data.report
+      const retained = Boolean(previous && previous.hasContent && (!incoming || !incoming.hasContent ||
+        (previous.date && incoming.date && incoming.date < previous.date)))
+      const report = retained ? previous : incoming
+      const market = report && report.market
+      const sameEdition = report && previous && report.id && report.id === previous.id
+      const hasStocks = Boolean(stockIds.length)
+      const hasSectors = Boolean(sectorIds.length)
       const startWithSectors = !this.profileLoaded && !this.tabSelected && !hasStocks && hasSectors
       this.profileLoaded = true
+      rememberReport(report)
       this.setData({
         loading: false,
         error: '',
@@ -107,11 +116,14 @@ Page({
         hasStocks,
         hasSectors,
         tab: startWithSectors ? 'sectors' : this.data.tab,
-        focus: focusView(report, market),
+        focus: report && report.lead,
         market,
         showAllMarketNews: Boolean(sameEdition && this.data.showAllMarketNews),
-        dateText: report ? formatReportDate(report.sourceDate || report.date) : '',
-        updateText: report ? formatBeijing(report.publishedAt).slice(-5) : ''
+        dateText: report ? report.dateText : '',
+        updateText: report ? report.updateText : '',
+        notice: report && report.hasContent && isOlderEdition(report) ? '本期早报暂未取得，当前显示上一份可用早报。'
+          : retained ? '暂未取得更新，当前显示上次读到的早报。' : '',
+        emptyTitle: incoming ? '本期暂无可显示内容' : latest === null ? '早报暂未取得' : '早报数据暂不可用'
       })
     } catch (error) {
       if (this.inFlight === request) {
@@ -126,7 +138,8 @@ Page({
     const next = nextReleaseAt(now)
     const currentDate = reportDateAt(now)
     const justAfterPublication = now - Date.parse(publishedAt(currentDate)) < 10 * 60000
-    const waiting = !this.data.report || this.data.report.date < currentDate
+    const report = this.data.report
+    const waiting = !report || !report.hasContent || isOlderEdition(report, now) || this.data.notice || this.data.error
     const delay = waiting && justAfterPublication ? 60000 : next - now
     this.refreshTimer = setTimeout(() => this.refresh(), delay + 250)
   },
@@ -143,21 +156,28 @@ Page({
 
   openItem(event) {
     const { kind, id } = event.currentTarget.dataset
+    if (!kind || !id || !this.data.report || !this.data.report.id) return
     wx.navigateTo({ url: detailUrl(kind, this.data.report.id, id) })
   },
 
   openFocusLink(event) {
     const { kind, id } = event.currentTarget.dataset
-    if (!kind || !id || !this.data.report) return
+    if (!kind || !id || !this.data.report || !this.data.report.id) return
     const reportId = this.data.report.id
     const url = kind === 'market' ? sourceUrl('market', reportId, id) : detailUrl(kind, reportId, id)
     wx.navigateTo({ url })
   },
 
   openMarketNews(event) {
-    const { sourceId } = event.currentTarget.dataset
-    if (!sourceId || !this.data.report) return
-    wx.navigateTo({ url: sourceUrl('market', this.data.report.id, sourceId) })
+    const { sourceId, url } = event.currentTarget.dataset
+    const report = this.data.report
+    if (!report) return
+    if (report.id && sourceId) wx.navigateTo({ url: sourceUrl('market', report.id, sourceId) })
+    else openInlineSource(url)
+  },
+
+  copyInlineSource(event) {
+    openInlineSource(event.currentTarget.dataset.url)
   },
 
   toggleMarketNews() {
@@ -771,11 +791,17 @@ function dateKey(timestamp) {
   return new Date(timestamp).toISOString().slice(0, 10)
 }
 
+function isDateKey(date) {
+  if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false
+  const time = Date.parse(date + 'T00:00:00Z')
+  return Number.isFinite(time) && dateKey(time) === date
+}
+
 function isTradingDate(date) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return false
+  if (!isDateKey(date)) return false
   const day = new Date(date + 'T00:00:00Z')
   const weekday = day.getUTCDay()
-  return weekday >= 1 && weekday <= 5 && dateKey(day.getTime()) === date &&
+  return weekday >= 1 && weekday <= 5 &&
     !closures.some(([start, end]) => start <= date && date <= end)
 }
 
@@ -809,16 +835,17 @@ function formatBeijing(instant) {
 }
 
 function formatReportDate(key) {
+  if (!isDateKey(key)) return ''
   const date = new Date(key + 'T00:00:00Z')
   const weekdays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六']
   return (date.getUTCMonth() + 1) + '月' + date.getUTCDate() + '日 · ' + weekdays[date.getUTCDay()]
 }
 
-module.exports = { isTradingDate, reportDateAt, publishedAt, briefNewsWindow, nextReleaseAt, formatBeijing, formatReportDate }
+module.exports = { isDateKey, isTradingDate, reportDateAt, publishedAt, briefNewsWindow, nextReleaseAt, formatBeijing, formatReportDate }
 
 },
 "utils/presentation": function(module) {
-const { formatBeijing } = load("utils/time")
+const { formatBeijing, formatReportDate, isDateKey } = load("utils/time")
 
 const watch = { label: '观察', color: 'neutral' }
 const noNews = { label: '--', color: 'neutral' }
@@ -844,15 +871,27 @@ function changeView(changePct) {
 
 function stockView(item) {
   const marketOnly = item.updateKind === 'market' || item.updateKind === 'event'
-  const outlook = marketOnly ? noNews : (outlooks[item.outlook] || (item.updateKind === 'news' ? watch : noNews))
+  const assessment = item.explanation || (item.reason && /(?:偏利好|偏利空|中性)[。！! ]*$/.test(item.reason))
+  const outlook = !marketOnly && assessment && Object.prototype.hasOwnProperty.call(outlooks, item.outlook)
+    ? outlooks[item.outlook] : noNews
   return {
     ...item,
     ...changeView(item.previousChangePct),
-    hasNews: item.updateKind ? item.updateKind === 'news' : Boolean(item.outlook || (item.sources && item.sources.length)),
     closeText: Number.isFinite(item.previousClose) ? '¥' + formatNumber(item.previousClose) : '—',
     outlookLabel: outlook.label,
     outlookColor: outlook.color
   }
+}
+
+function quoteDate(item, editionDate) {
+  const dates = [item.closeDate, item.marketDate].filter(date => isDateKey(date))
+  const date = dates[0]
+  return date && (!editionDate || date < editionDate) && dates.every(value => value === date) ? date : ''
+}
+
+function quoteDateText(date, editionDate) {
+  if (!date) return ''
+  return editionDate && date.slice(0, 4) === editionDate.slice(0, 4) ? formatReportDate(date).split(' · ')[0] : date
 }
 
 function sourceView(source) {
@@ -876,7 +915,201 @@ function sourceUrl(kind, reportId, sourceId, id) {
     key + '=' + encodeURIComponent(query[key])).join('&')
 }
 
-module.exports = { formatNumber, changeView, stockView, sourceView, detailUrl, sourceUrl }
+function sourceLink(url) {
+  return typeof url === 'string' && /^https?:\/\/[^\s/?#]+[^\s]*$/i.test(url) ? url : ''
+}
+
+function copySourceLink(url) {
+  if (sourceLink(url)) {
+    wx.setClipboardData({ data: url, success: () => wx.showToast({ title: '已复制原文链接', icon: 'none' }) })
+  }
+}
+
+module.exports = { formatNumber, changeView, stockView, quoteDate, quoteDateText, sourceView, detailUrl, sourceUrl, sourceLink, copySourceLink }
+
+},
+"utils/report": function(module) {
+const { formatBeijing, formatReportDate, isDateKey } = load("utils/time")
+const { changeView, formatNumber, quoteDate, quoteDateText, sourceLink, sourceView, stockView } = load("utils/presentation")
+const { focusView } = load("utils/brief-focus")
+
+let visibleReport = null
+
+function rows(value) {
+  return Array.isArray(value) ? value : []
+}
+
+function string(value) {
+  return typeof value === 'string' ? value.trim() : ''
+}
+
+function copy(value) {
+  const text = string(value)
+  return /^(?:[-—]+|本期暂?(?:无|未收录)(?:相关|该股的|该板块的)?(?:新?消息|新闻)[。.]?)$/.test(text) ? '' : text
+}
+
+function itemIdentity(item, fallbackName) {
+  const id = item && string(item.id)
+  const name = item && (string(item.name) || fallbackName || id)
+  return name ? { id, name, key: id || name } : null
+}
+
+function sourceRecord(value, fallback = {}) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null
+  const url = sourceLink(string(value.url))
+  const id = string(value.id) || string(fallback.id) || url
+  const publisher = string(value.publisher)
+  const title = string(value.title) || string(fallback.title) || (url && (publisher || '查看原文'))
+  if (!title) return null
+  return sourceView({
+    ...value, id, key: id || title, url, title, publisher,
+    publishedAt: string(value.publishedAt),
+    summary: copy(value.summary) || copy(fallback.summary),
+    facts: rows(value.facts).filter(fact => fact && string(fact.label) && (string(fact.value) || Number.isFinite(fact.value)))
+  })
+}
+
+function sources(value) {
+  return rows(value).map(source => sourceRecord(source)).filter(Boolean)
+}
+
+function newsRows(value) {
+  return rows(value).filter(Boolean).map(row => {
+    const source = sourceRecord(row.source, row) || ((row.url || row.publisher || row.publishedAt) && sourceRecord(row)) || null
+    const title = copy(row.title) || (source && source.title)
+    const summary = copy(row.summary)
+    return title && { id: string(row.id) || (source && source.id) || title, title, summary, source }
+  }).filter(Boolean)
+}
+
+function hasStockQuote(stock) {
+  return Number.isFinite(stock.previousClose) || Number.isFinite(stock.previousChangePct)
+}
+
+function stockRecord(stock, editionDate, isDemo, snapshotDate) {
+  const identity = itemIdentity(stock, stock && string(stock.code))
+  if (!identity) return null
+  const code = string(stock.code)
+  const closeDate = hasStockQuote(stock) ? quoteDate(stock, editionDate) || snapshotDate || '' : ''
+  const reason = copy(stock.reason)
+  const currentSources = sources(stock.sources).concat(sources(stock.eventSources))
+  const backgroundSources = sources(stock.backgroundSources)
+  return stockView({
+    ...stock, ...identity, code, closeDate, closeDateText: quoteDateText(closeDate, editionDate),
+    priceSource: string(stock.priceSource && stock.priceSource.publisher),
+    closeLabel: isDemo && closeDate ? '昨收' : '收盘',
+    reason, displayReason: reason || (currentSources[0] && currentSources[0].title) || '',
+    explanation: copy(stock.explanation),
+    sources: currentSources,
+    backgroundSources,
+    inlineSources: currentSources.concat(backgroundSources)
+  })
+}
+
+function sectorRecord(sector, editionDate, isDemo) {
+  const identity = itemIdentity(sector)
+  if (!identity) return null
+  const snapshot = sector.marketSnapshot
+  const snapshotDate = isDemo && snapshot ? quoteDate({ closeDate: snapshot.date }, editionDate) : ''
+  const representatives = rows(snapshot && snapshot.stocks).filter(item => item && hasStockQuote(item))
+    .map(item => stockRecord(item, editionDate, isDemo, snapshotDate)).filter(Boolean)
+  const news = newsRows(sector.news).concat(newsRows(sector.events))
+  const backgroundNews = newsRows(sector.backgroundNews)
+  const summary = copy(sector.summary)
+  return {
+    ...identity,
+    summary, displaySummary: summary || (news[0] && news[0].title) || '',
+    explanation: copy(sector.explanation),
+    news,
+    backgroundNews,
+    inlineNews: news.concat(backgroundNews),
+    relatedStocks: rows(sector.relatedStocks).filter(item => itemIdentity(item, item && string(item.code))),
+    marketSnapshot: representatives.length ? { stocks: representatives, publisher: string(snapshot.publisher) } : null
+  }
+}
+
+function marketRecord(overview, editionDate, isDemo) {
+  if (!overview) return null
+  const demoDate = isDemo ? quoteDate({ closeDate: overview.closeDate }, editionDate) : ''
+  const indices = rows(overview.indices).filter(index => index && (Number.isFinite(index.close) || Number.isFinite(index.changePct)))
+    .map(index => {
+      const identity = itemIdentity(index, string(index.id))
+      if (!identity) return null
+      const closeDate = quoteDate(index, editionDate) || demoDate
+      return {
+        ...index, ...identity, closeDate, closeDateText: quoteDateText(closeDate, editionDate),
+        closeText: Number.isFinite(index.close) ? formatNumber(index.close) : '',
+        ...changeView(index.changePct)
+      }
+    }).filter(Boolean)
+  const sharedDate = indices.length && indices.every(index => index.closeDate === indices[0].closeDate) ? indices[0].closeDate : ''
+  const dateLabel = quoteDateText(sharedDate, editionDate)
+  const news = sources(overview.news).map(item => {
+    const impact = item.impact || {}
+    const target = string(impact.target)
+    const positive = impact.direction === 'positive'
+    const negative = impact.direction === 'negative'
+    return {
+      ...item,
+      impactText: target && (positive || negative) ? target + (positive ? '利好' : '利空') : '',
+      impactColor: positive ? 'up' : 'down'
+    }
+  })
+  if (!indices.length && !news.length) return null
+  return {
+    indices, news, sharedDate,
+    closeLabel: [dateLabel, isDemo && sharedDate ? '昨收' : '收盘行情'].filter(Boolean).join(' · ')
+  }
+}
+
+function reportRecord(payload, isDemo) {
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload)) return null
+  // The published API also accepts the edition date as the route identifier.
+  const id = string(payload.id) || (isDateKey(payload.date) ? payload.date : '')
+  const date = isDateKey(payload.date) ? payload.date : isDateKey(id) ? id : ''
+  const editionDate = isDemo && isDateKey(payload.sourceDate) ? payload.sourceDate : date
+  const stocks = rows(payload.stocks).map(stock => stockRecord(stock, editionDate, isDemo)).filter(stock => stock &&
+    (hasStockQuote(stock) || stock.reason || stock.explanation || stock.sources.length || stock.backgroundSources.length))
+  const sectors = rows(payload.sectors).map(sector => sectorRecord(sector, editionDate, isDemo)).filter(sector => sector &&
+    (sector.summary || sector.explanation || sector.news.length || sector.backgroundNews.length || sector.marketSnapshot ||
+      sector.relatedStocks.some(stock => stocks.some(row => row.id === stock.id))))
+  const market = marketRecord(payload.marketOverview, editionDate, isDemo)
+  const lead = focusView({ id, stocks, sectors, focus: payload.focus }, market)
+  const hasContent = Boolean(stocks.length || sectors.length || market || lead)
+  if (!date && !hasContent) return null
+  return {
+    id, date, stocks, sectors, market, hasContent, lead,
+    dateText: formatReportDate(editionDate),
+    updateText: formatBeijing(string(payload.publishedAt)).slice(-5),
+    stockCloseLabel: isDemo && stocks.length && stocks.every(stock => !hasStockQuote(stock) || stock.closeDate) ? '昨收' : '收盘'
+  }
+}
+
+function editionItem(report, kind, id) {
+  if (!report) return null
+  const list = kind === 'stock' ? report.stocks : report.sectors
+  return list.find(item => item.id === id) || null
+}
+
+function editionSource(report, kind, id, sourceId) {
+  if (!report) return null
+  if (kind === 'market') return report.market && report.market.news.find(source => source.id === sourceId)
+  const item = editionItem(report, kind, id)
+  if (!item) return null
+  if (kind === 'stock') return item.sources.concat(item.backgroundSources).find(source => source.id === sourceId)
+  const row = item.news.concat(item.backgroundNews).find(news => news.source && news.source.id === sourceId)
+  return row && row.source
+}
+
+function rememberReport(report) {
+  visibleReport = report && report.id && report.hasContent ? report : null
+}
+
+function recentReport(id) {
+  return visibleReport && visibleReport.id === id ? visibleReport : null
+}
+
+module.exports = { reportRecord, editionItem, editionSource, rememberReport, recentReport }
 
 },
 "utils/brief-focus": function(module) {
@@ -897,37 +1130,85 @@ function personalizedParts(report, market) {
   ])
   const clean = []
   for (const part of parts) {
-    if (!part || typeof part.text !== 'string' || !part.text.length) return null
+    if (!part || typeof part.text !== 'string' || !part.text.trim()) return null
     const text = part.text.replace(/\s+/g, ' ')
     const { kind, id } = part
     if (kind || id) {
       const ids = targets.get(kind)
-      if (!id || !ids || !ids.has(id)) return null
+      if (!id || !ids || !ids.has(id) || !/[0-9A-Za-z\u3400-\u9fff]/.test(text)) return null
     }
-    clean.push(kind ? { text, kind, id } : { text })
+    clean.push(kind && report.id ? { text, kind, id } : { text })
   }
-  return boundedText(clean.map(part => part.text).join('')) ? clean : null
+  const paragraph = clean.map(part => part.text).join('').trim()
+  if (!boundedText(paragraph) || !/[0-9A-Za-z\u3400-\u9fff]/.test(paragraph) || /：\s*(?:[。；、，：]|$)/.test(paragraph)) return null
+  if (!report.stocks.length && !report.sectors.length && !market && !/[。！？.!?]$/.test(paragraph)) return null
+  return clean
 }
 
-function marketParts(market) {
+function excerpt(text, length) {
+  const letters = Array.from(text.trim().replace(/\s+/g, ' ').replace(/[。；、，：]+$/, ''))
+  return letters.length > length ? letters.slice(0, length - 1).join('') + '…' : letters.join('')
+}
+
+function stockQuote(stock) {
+  if (stock.closeText !== '—') return `收盘价 ${stock.closeText}`
+  return stock.changeText !== '—' ? `涨跌幅 ${stock.changeText}` : ''
+}
+
+function sectorNote(sector) {
+  const story = sector.news[0]
+  const representative = sector.marketSnapshot && sector.marketSnapshot.stocks[0]
+  return sector.summary || (story && story.title) || sector.explanation ||
+    (representative && `${representative.name}${stockQuote(representative)}`)
+}
+
+function watchlistParts(report) {
+  const stocks = report.stocks.map(stock => ({
+    item: stock, kind: 'stock',
+    note: stock.reason || (stock.sources[0] && stock.sources[0].title) || stock.explanation || stockQuote(stock)
+  })).filter(entry => entry.note)
+  const sectors = report.sectors.map(sector => ({
+    item: sector, kind: 'sector',
+    note: sectorNote(sector)
+  })).filter(entry => entry.note)
+  const selected = [stocks[0], sectors[0], stocks[1]].filter(Boolean)
+  const parts = []
+  for (const { item, kind, note } of selected) {
+    const name = excerpt(item.name, 10)
+    const summary = excerpt(note, 22)
+    if (!name || !summary) continue
+    const label = report.id && item.id ? { text: name, kind, id: item.id } : { text: name }
+    const block = [label, { text: `：${summary}。` }]
+    if (boundedText(parts.concat(block).map(part => part.text).join(''))) parts.push(...block)
+  }
+  return parts.length ? parts : null
+}
+
+function marketParts(market, id) {
   if (!market) return null
-  const first = market.news.find(item => typeof item.title === 'string' && boundedText(item.title))
+  const first = market.news[0]
   if (first) {
-    const text = first.title.trim()
-    return [first.id ? { text, kind: 'market', id: first.id } : { text }]
+    const text = excerpt(first.title, FOCUS_CHAR_LIMIT)
+    return [id && first.id ? { text, kind: 'market', id: first.id } : { text }]
   }
   if (!market.indices.length) return null
 
-  const up = market.indices.filter(item => item.changePct > 0).length
-  const down = market.indices.filter(item => item.changePct < 0).length
-  const flat = market.indices.length - up - down
+  const movesKnown = market.indices.filter(item => Number.isFinite(item.changePct))
+  if (!movesKnown.length) {
+    const index = market.indices[0]
+    return [{ text: `${excerpt(index.name, 16)}收盘点位 ${index.closeText}。` }]
+  }
+  const up = movesKnown.filter(item => item.changePct > 0).length
+  const down = movesKnown.filter(item => item.changePct < 0).length
+  const flat = movesKnown.length - up - down
   const moves = [up && `${up} 个指数上涨`, down && `${down} 个指数下跌`, flat && `${flat} 个指数持平`]
-  return [{ text: `上一交易日，${moves.filter(Boolean).join('、')}。` }]
+  const date = market.sharedDate && market.indices[0].closeDateText
+  return [{ text: `${date || '可用行情中'}，${moves.filter(Boolean).join('、')}。` }]
 }
 
 function focusView(report, market) {
   if (!report) return null
-  const parts = personalizedParts(report, market) || marketParts(market)
+  const parts = personalizedParts(report, market) || watchlistParts(report) || marketParts(market, report.id)
   return parts && parts.map((part, key) => ({ ...part, key }))
 }
 
@@ -937,6 +1218,16 @@ module.exports = { FOCUS_CHAR_LIMIT, focusView }
 "pages/picker/index": function(module) {
 const api = load("services/api")
 const PAGE_SIZE = 50
+
+function usableOptions(rows) {
+  const ids = new Set()
+  return (Array.isArray(rows) ? rows : []).filter(item => {
+    if (!item || typeof item.id !== 'string' || !item.id.trim() ||
+        typeof item.name !== 'string' || !item.name.trim() || ids.has(item.id)) return false
+    ids.add(item.id)
+    return true
+  })
+}
 
 function followedFirst(items, selected) {
   const followed = items.filter(item => selected.has(item.id))
@@ -974,13 +1265,22 @@ Page({
     this.setData({ loading: true, error: '' })
     try {
       const [catalog, profile] = await Promise.all([api.getCatalog(), api.getProfile()])
-      this.selected = {
+      if (profile !== null && (!profile || ![profile.stockIds, profile.sectorIds].every(
+        ids => Array.isArray(ids) && ids.every(id => typeof id === 'string' && id.trim())
+      ))) throw new Error('原有关注暂未读全，请重新加载。')
+      // Keep unsaved choices when retrying an incomplete catalog.
+      if (!this.selected) this.selected = {
         stocks: new Set(profile ? profile.stockIds : []),
         sectors: new Set(profile ? profile.sectorIds : [])
       }
       this.catalog = {
-        stocks: followedFirst(catalog.stocks, this.selected.stocks),
-        sectors: followedFirst(catalog.sectors, this.selected.sectors)
+        stocks: followedFirst(usableOptions(catalog && catalog.stocks), this.selected.stocks),
+        sectors: followedFirst(usableOptions(catalog && catalog.sectors), this.selected.sectors)
+      }
+      const tab = this.data.activeTab
+      const other = tab === 'stocks' ? 'sectors' : 'stocks'
+      if (!this.catalog[tab].length && this.catalog[other].length) {
+        this.setData({ activeTab: other, query: '' })
       }
       this.refreshOptions()
       this.setData({ loading: false })
@@ -993,9 +1293,10 @@ Page({
     const { activeTab } = this.data
     const query = this.data.query.trim().normalize('NFKC').toLowerCase()
     const catalog = this.catalog[activeTab]
+    this.setData({ catalogEmpty: !catalog.length })
     this.results = query ? catalog.filter(item =>
       item.name.toLowerCase().includes(query) ||
-      (item.code && item.code.toLowerCase().includes(query)) ||
+      (item.code != null && String(item.code).toLowerCase().includes(query)) ||
       String(item.id).toLowerCase() === query
     ) : catalog
     this.showOptions(PAGE_SIZE)
@@ -1113,15 +1414,11 @@ Page({
 },
 "pages/detail/index": function(module) {
 const api = load("services/api")
-const { formatReportDate, formatBeijing } = load("utils/time")
-const { stockView, sourceView, detailUrl, sourceUrl } = load("utils/presentation")
+const { detailUrl, sourceUrl } = load("utils/presentation")
+const { reportRecord, editionItem, recentReport } = load("utils/report")
 
-function sourceGroup(title, rows) {
-  return { title, rows: (rows || []).map(row => ({ ...row, source: sourceView(row.source) })) }
-}
-
-function stockSources(sources) {
-  return (sources || []).map(source => ({ id: source.id, title: source.title, source }))
+function stockSourceRows(sources) {
+  return sources.map(source => ({ id: source.key, title: source.title, source }))
 }
 
 Page({
@@ -1150,39 +1447,53 @@ Page({
     this.setData({ loading: true, error: '' })
     const { kind, reportId, id } = this.params
     try {
-      const report = await api.getBrief(reportId)
-      const items = report && (kind === 'stock' ? report.stocks : report.sectors)
-      const entry = items && items.find(item => item.id === id)
+      const recent = recentReport(reportId)
+      let report
+      try {
+        report = reportRecord(await api.getBrief(reportId), api.isDemo)
+      } catch (error) {
+        if (!editionItem(recent, kind, id)) throw error
+      }
+      if (!report || report.id !== reportId || !editionItem(report, kind, id)) report = recent
+      const entry = editionItem(report, kind, id)
       if (!entry) {
         this.setData({ loading: false, item: null })
         return
       }
       const snapshot = entry.marketSnapshot
-      const firstStory = (entry.news || [])[0]
+      const firstStory = kind === 'stock' ? entry.sources[0] : entry.news[0]
+      const lead = kind === 'stock' ? entry.reason : entry.summary
       const item = kind === 'stock'
         ? {
-            ...stockView(entry),
+            ...entry,
+            lead,
+            showLead: Boolean(entry.explanation || (lead && (!firstStory || lead !== firstStory.title))),
             sourceGroups: [
-              sourceGroup('本期消息', stockSources(entry.updateKind === 'event' ? [] : entry.sources)),
-              sourceGroup('往期披露', stockSources(entry.backgroundSources))
+              { title: '本期消息', rows: stockSourceRows(entry.sources) },
+              { title: '往期披露', rows: stockSourceRows(entry.backgroundSources) }
             ]
           }
         : {
             ...entry,
-            hasNews: Boolean(firstStory),
-            showLead: Boolean(entry.explanation || (firstStory && entry.summary && entry.summary !== firstStory.title)),
-            marketSnapshot: snapshot && { ...snapshot, stocks: snapshot.stocks.map(stockView) },
+            lead,
+            showLead: Boolean(entry.explanation || (lead && (!firstStory || lead !== firstStory.title))),
+            marketSnapshot: snapshot && {
+              ...snapshot,
+              label: snapshot.stocks.every(stock => stock.closeLabel === '昨收') ? '代表股昨收' : '代表股收盘行情',
+              sharedDate: snapshot.stocks.every(stock => stock.closeDate === snapshot.stocks[0].closeDate)
+                ? snapshot.stocks[0].closeDate : ''
+            },
             sourceGroups: [
-              sourceGroup('重点新闻', entry.news),
-              sourceGroup('往期披露', entry.backgroundNews)
+              { title: '本期消息', rows: entry.news },
+              { title: '往期披露', rows: entry.backgroundNews }
             ],
             relatedStocks: (entry.relatedStocks || []).filter(stock => report.stocks.some(row => row.id === stock.id))
           }
       this.setData({
         loading: false,
         item,
-        dateText: formatReportDate(report.sourceDate || report.date),
-        updateText: formatBeijing(report.publishedAt).slice(-5)
+        dateText: report.dateText,
+        updateText: report.updateText
       })
     } catch (error) {
       this.setData({ loading: false, error: error.message || '详情加载失败。' })
@@ -1209,7 +1520,8 @@ Page({
 },
 "pages/source/index": function(module) {
 const api = load("services/api")
-const { sourceView } = load("utils/presentation")
+const { copySourceLink } = load("utils/presentation")
+const { reportRecord, editionSource, recentReport } = load("utils/report")
 
 Page({
   data: { entry: null, loading: true, error: '' },
@@ -1226,21 +1538,16 @@ Page({
       if (!reportId || !sourceId || !['stock', 'sector', 'market'].includes(kind) || (kind !== 'market' && !id)) {
         throw new Error('这条消息暂不可见。')
       }
-      const report = await api.getBrief(reportId)
-      if (!report) throw new Error('这条消息暂不可见。')
-      const list = kind === 'stock' ? report.stocks : report.sectors
-      const item = list.find(row => row.id === id)
-      const news = item && kind === 'sector' && (item.news || [])
-        .concat(item.events || [], item.backgroundNews || [])
-        .find(row => row.source && row.source.id === sourceId)
-      const marketNews = report.marketOverview && report.marketOverview.news
-      const source = kind === 'market'
-        ? (marketNews || []).find(row => row.id === sourceId)
-        : kind === 'stock'
-        ? item && (item.sources || []).concat(item.eventSources || [], item.backgroundSources || []).find(row => row.id === sourceId)
-        : news && news.source
-      if (!source) throw new Error('这条消息暂不可见。')
-      const entry = sourceView({ ...source, summary: source.summary || (news && news.summary) || '' })
+      const recent = editionSource(recentReport(reportId), kind, id, sourceId)
+      let entry
+      try {
+        const report = reportRecord(await api.getBrief(reportId), api.isDemo)
+        if (report && report.id === reportId) entry = editionSource(report, kind, id, sourceId)
+      } catch (error) {
+        if (!recent) throw error
+      }
+      entry = entry || recent
+      if (!entry) throw new Error('这条消息暂不可见。')
       this.setData({ entry, loading: false })
     } catch (error) {
       this.setData({ loading: false, error: error.message || '消息加载失败，请重试。' })
@@ -1248,10 +1555,7 @@ Page({
   },
 
   copySource() {
-    const url = this.data.entry && this.data.entry.url
-    if (typeof url === 'string' && /^https:\/\/[^\s]+$/i.test(url)) {
-      wx.setClipboardData({ data: url, success: () => wx.showToast({ title: '已复制原文链接', icon: 'none' }) })
-    }
+    copySourceLink(this.data.entry && this.data.entry.url)
   }
 })
 
